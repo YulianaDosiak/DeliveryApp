@@ -1,0 +1,43 @@
+﻿@page
+@model DeliveryWebApp.Pages.Products.IndexModel
+@{
+    ViewData["Title"] = "Products";
+}
+<div class="text-center">
+    <h1>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle;" />
+
+        Products List (DeliveryDB)
+
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+    </h1>
+</div>
+
+<p>
+    <a asp-page="Create" class="btn btn-primary">Create New Product</a>
+</p>
+
+<table class="table table-striped">
+    <thead>
+        <tr>
+            <th>ID</th>
+            <th>Name</th>
+            <th>Price</th>
+            <th>Actions</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var product in Model.Products)
+        {
+            <tr>
+                <td>@product.Id</td>
+                <td>@product.Name</td>
+                <td>@product.Price.ToString("C")</td>
+                <td>
+                    <a asp-page="Edit" asp-route-id="@product.Id" class="btn btn-sm btn-warning">Edit</a>
+                    <a asp-page="Delete" asp-route-id="@product.Id" class="btn btn-sm btn-danger">Delete</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>
