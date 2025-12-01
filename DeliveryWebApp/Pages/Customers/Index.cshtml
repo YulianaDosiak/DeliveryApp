@@ -1,0 +1,27 @@
+﻿@page
+@model DeliveryWebApp.Pages.Customers.IndexModel
+@{
+    ViewData["Title"] = "Customers";
+}
+
+<h1 class="text-center" style="color:#ff1493">Customers List 💖</h1>
+<p><a asp-page="Create" class="btn btn-primary">Add New Customer</a></p>
+
+<table class="table table-striped">
+    <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Actions</th></tr></thead>
+    <tbody>
+        @foreach (var c in Model.Customers)
+        {
+            <tr>
+                <td>@c.Id</td>
+                <td>@c.Name</td>
+                <td>@c.Phone</td>
+                <td>
+                    <form method="post" asp-page-handler="Delete" asp-route-id="@c.Id" style="display:inline;">
+                        <button class="btn btn-sm btn-danger">Delete</button>
+                    </form>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

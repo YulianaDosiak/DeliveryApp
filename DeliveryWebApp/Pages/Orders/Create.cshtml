@@ -1,0 +1,37 @@
+﻿@page
+@model DeliveryWebApp.Pages.Orders.CreateModel
+<h1 style="color:#ff1493">Create Order</h1>
+<div class="row">
+    <div class="col-md-5">
+        <form method="post" style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #ffc1e3;">
+
+            <div class="mb-3">
+                <label class="form-label" style="font-weight:bold; color:#c71585">Select Customer</label>
+                <select asp-for="Order.CustomerId" asp-items="Model.CustomerList" class="form-control">
+                    <option value="">-- Choose a Customer --</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" style="font-weight:bold; color:#c71585">Assign Courier</label>
+                <select asp-for="Order.CourierId" asp-items="Model.CourierList" class="form-control">
+                    <option value="">-- No Courier (Yet) --</option>
+                </select>
+            </div>
+
+            <div class="mb-3">
+                <label class="form-label" style="font-weight:bold; color:#c71585">Status</label>
+                <select asp-for="Order.Status" class="form-control">
+                    <option value="Pending">Pending</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Delivering">Delivering</option>
+                    <option value="Completed">Completed</option>
+                    <option value="Canceled">Canceled</option>
+                </select>
+            </div>
+
+            <button type="submit" class="btn btn-primary">Create Order</button>
+            <a asp-page="Index" class="btn btn-warning">Back</a>
+        </form>
+    </div>
+</div>

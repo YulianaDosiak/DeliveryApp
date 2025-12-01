@@ -1,7 +1,7 @@
-﻿using DeliveryWebApp.Models;
-using DeliveryWebApp.Services;
-using Microsoft.AspNetCore.Mvc;
+﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using DeliveryWebApp.Models;
+using DeliveryWebApp.Services;
 
 namespace DeliveryWebApp.Pages.Products
 {
@@ -21,6 +21,13 @@ namespace DeliveryWebApp.Pages.Products
         {
             if (!ModelState.IsValid)
             {
+                return Page();
+            }
+
+            // Check for duplicates
+            if (_db.ProductExists(Product.Name))
+            {
+                ModelState.AddModelError("Product.Name", "This product already exists! Please choose another name.");
                 return Page();
             }
 
