@@ -11,7 +11,7 @@ namespace DeliveryWebApp.Pages.Orders
         public List<Order> Orders { get; set; } = new();
         public IndexModel(DatabaseService db) => _db = db;
 
-        public void OnGet() => Orders = _db.GetAllOrdersWithDetails(); // Метод з JOIN
+        public void OnGet() => Orders = _db.GetAllOrdersWithDetails();
 
         public IActionResult OnPostDelete(int id)
         {

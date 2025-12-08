@@ -9,6 +9,7 @@ namespace DeliveryWebApp.Pages.Customers
     {
         private readonly DatabaseService _db;
         public List<Customer> Customers { get; set; } = new();
+
         public IndexModel(DatabaseService db) => _db = db;
 
         public void OnGet() => Customers = _db.GetAllCustomers();

@@ -7,13 +7,14 @@ namespace DeliveryWebApp.Models
         public int Id { get; set; }
 
         [Required]
-        public int CustomerId { get; set; } 
-        public int? CourierId { get; set; }
+        public int CustomerId { get; set; } // Foreign Key
+
+        public int? CourierId { get; set; } // Foreign Key (nullable)
 
         public DateTime OrderDate { get; set; }
         public string Status { get; set; } = "Pending";
 
-        // не для бази 
+        //not in DB
         public string? CustomerName { get; set; }
         public string? CourierName { get; set; }
     }

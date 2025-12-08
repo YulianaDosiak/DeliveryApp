@@ -8,27 +8,12 @@ namespace DeliveryWebApp.Pages.Customers
     public class CreateModel : PageModel
     {
         private readonly DatabaseService _db;
-
-        [BindProperty]
-        public Customer Customer { get; set; } = new();
-
-        public CreateModel(DatabaseService db)
-        {
-            _db = db;
-        }
-
-        public void OnGet()
-        {
-        }
-
+        [BindProperty] public Customer Customer { get; set; } = new();
+        public CreateModel(DatabaseService db) => _db = db;
+        public void OnGet() { }
         public IActionResult OnPost()
         {
-            if (!ModelState.IsValid)
-            {
-               
-                return Page();
-            }
-
+            if (!ModelState.IsValid) return Page();
             _db.CreateCustomer(Customer);
             return RedirectToPage("Index");
         }

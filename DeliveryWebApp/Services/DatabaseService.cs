@@ -16,75 +16,73 @@ namespace DeliveryWebApp.Services
 
         private NpgsqlConnection GetConnection() => new NpgsqlConnection(_connectionString);
 
-        // READ ALL
         public List<Product> GetAllProducts()
         {
-            var products = new List<Product>();
-            using (var conn = GetConnection())
+            var list = new List<Product>();
+            using var conn = GetConnection();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("SELECT id, name, price FROM products ORDER BY id", conn);
+            using var reader = cmd.ExecuteReader();
+            while (reader.Read())
             {
-                conn.Open();
-                var sql = "SELECT id, name, price FROM products ORDER BY id";
-                using (var cmd = new NpgsqlCommand(sql, conn))
+                list.Add(new Product
                 {
-                    using (var reader = cmd.ExecuteReader())
-                    {
-                        while (reader.Read())
-                        {
-                            products.Add(new Product
-                            {
-                                Id = reader.GetInt32(0),
-                                Name = reader.GetString(1),
-                                Price = reader.GetDecimal(2)
-                            });
-                        }
-                    }
-                }
+                    Id = reader.GetInt32(0),
+                    Name = reader.GetString(1),
+                    Price = reader.GetDecimal(2)
+                });
             }
-            return products;
+            return list;
         }
 
-        // READ ONE
+        public void CreateProduct(Product product)
+        {
+            using var conn = GetConnection();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("INSERT INTO products (name, price) VALUES (@name, @price)", conn);
+            cmd.Parameters.AddWithValue("name", product.Name);
+            cmd.Parameters.AddWithValue("price", product.Price);
+            cmd.ExecuteNonQuery();
+        }
+
+        public void UpdateProduct(Product product)
+        {
+            using var conn = GetConnection();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("UPDATE products SET name = @name, price = @price WHERE id = @id", conn);
+            cmd.Parameters.AddWithValue("id", product.Id);
+            cmd.Parameters.AddWithValue("name", product.Name);
+            cmd.Parameters.AddWithValue("price", product.Price);
+            cmd.ExecuteNonQuery();
+        }
+
+        public void DeleteProduct(int id)
+        {
+            using var conn = GetConnection();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("DELETE FROM products WHERE id = @id", conn);
+            cmd.Parameters.AddWithValue("id", id);
+            cmd.ExecuteNonQuery();
+        }
+
         public Product? GetProductById(int id)
         {
             Product? product = null;
-            using (var conn = GetConnection())
+            using var conn = GetConnection();
+            conn.Open();
+            using var cmd = new NpgsqlCommand("SELECT id, name, price FROM products WHERE id = @id", conn);
+            cmd.Parameters.AddWithValue("id", id);
+            using var reader = cmd.ExecuteReader();
+            if (reader.Read())
             {
-                conn.Open();
-                var sql = "SELECT id, name, price FROM products WHERE id = @id";
-                using (var cmd = new NpgsqlCommand(sql, conn))
+                product = new Product
                 {
-                    cmd.Parameters.AddWithValue("id", id);
-                    using (var reader = cmd.ExecuteReader())
-                    {
-                        if (reader.Read())
-                        {
-                            product = new Product
-                            {
-                                Id = reader.GetInt32(0),
-                                Name = reader.GetString(1),
-                                Price = reader.GetDecimal(2)
-                            };
-                        }
-                    }
-                }
+                    Id = reader.GetInt32(0),
+                    Name = reader.GetString(1),
+                    Price = reader.GetDecimal(2)
+                };
             }
             return product;
-        }
-
-        // CREATE
-        public void CreateProduct(Product product)
-        {
-            using (var conn = GetConnection())
-            {
-                conn.Open();
-                var sql = "INSERT INTO products (name, price) VALUES (@name, @price)";
-                using (var cmd = new NpgsqlCommand(sql, conn))
-                {
-                    cmd.Parameters.AddWithValue("name", product.Name);
-                    cmd.Parameters.AddWithValue("price", product.Price);
-                    cmd.ExecuteNonQuery();
-                }
-            }
         }
 
         public bool ProductExists(string name)
@@ -93,39 +91,8 @@ namespace DeliveryWebApp.Services
             conn.Open();
             using var cmd = new NpgsqlCommand("SELECT COUNT(*) FROM products WHERE LOWER(name) = LOWER(@name)", conn);
             cmd.Parameters.AddWithValue("name", name);
-
             long count = (long)cmd.ExecuteScalar()!;
             return count > 0;
-        }
-
-        public void UpdateProduct(Product product)
-        {
-            using (var conn = GetConnection())
-            {
-                conn.Open();
-                var sql = "UPDATE products SET name = @name, price = @price WHERE id = @id";
-                using (var cmd = new NpgsqlCommand(sql, conn))
-                {
-                    cmd.Parameters.AddWithValue("id", product.Id);
-                    cmd.Parameters.AddWithValue("name", product.Name);
-                    cmd.Parameters.AddWithValue("price", product.Price);
-                    cmd.ExecuteNonQuery();
-                }
-            }
-        }
-
-        public void DeleteProduct(int id)
-        {
-            using (var conn = GetConnection())
-            {
-                conn.Open();
-                var sql = "DELETE FROM products WHERE id = @id";
-                using (var cmd = new NpgsqlCommand(sql, conn))
-                {
-                    cmd.Parameters.AddWithValue("id", id);
-                    cmd.ExecuteNonQuery();
-                }
-            }
         }
 
         public List<Customer> GetAllCustomers()
@@ -160,12 +127,9 @@ namespace DeliveryWebApp.Services
             using var conn = GetConnection();
             conn.Open();
             using var cmd = new NpgsqlCommand("INSERT INTO customers (name, phone, address) VALUES (@n, @p, @a)", conn);
-
-            //no DBNull.Value anymore
             cmd.Parameters.AddWithValue("n", c.Name);
             cmd.Parameters.AddWithValue("p", c.Phone);
             cmd.Parameters.AddWithValue("a", c.Address);
-
             cmd.ExecuteNonQuery();
         }
 
@@ -210,7 +174,7 @@ namespace DeliveryWebApp.Services
                     Id = reader.GetInt32(0),
                     OrderDate = reader.GetDateTime(1),
                     Status = reader.GetString(2),
-                    CustomerName = reader.GetString(3), // Ім'я замість ID
+                    CustomerName = reader.GetString(3),
                     CourierName = reader.IsDBNull(4) ? "Not Assigned" : reader.GetString(4)
                 });
             }
@@ -219,11 +183,26 @@ namespace DeliveryWebApp.Services
 
         public void CreateOrder(Order o)
         {
+            if (o.CustomerId <= 0)
+            {
+                throw new Exception("Error: You must select a Customer!");
+            }
+
+            if (string.IsNullOrEmpty(o.Status)) o.Status = "Pending";
+
             using var conn = GetConnection();
             conn.Open();
-            using var cmd = new NpgsqlCommand("INSERT INTO orders (customer_id, courier_id, status) VALUES (@cid, @crid, @stat)", conn);
+
+            var sql = "INSERT INTO orders (customer_id, courier_id, status, order_date) VALUES (@cid, @crid, @stat::order_status, CURRENT_TIMESTAMP)";
+
+            using var cmd = new NpgsqlCommand(sql, conn);
             cmd.Parameters.AddWithValue("cid", o.CustomerId);
-            cmd.Parameters.AddWithValue("crid", (object)o.CourierId ?? DBNull.Value);
+
+            if (o.CourierId != null && o.CourierId > 0)
+                cmd.Parameters.AddWithValue("crid", o.CourierId);
+            else
+                cmd.Parameters.AddWithValue("crid", DBNull.Value);
+
             cmd.Parameters.AddWithValue("stat", o.Status);
             cmd.ExecuteNonQuery();
         }
