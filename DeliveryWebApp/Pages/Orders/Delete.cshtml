@@ -1,0 +1,24 @@
+﻿@page
+@model DeliveryWebApp.Pages.Orders.DeleteModel
+@{
+    ViewData["Title"] = "Delete Order";
+}
+
+<h2 class="text-center text-danger mb-4">Delete Order</h2>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm border-danger" style="border-radius: 20px;">
+            <div class="card-body text-center p-5">
+                <h4 class="mb-4">Are you sure you want to delete this order?</h4>
+                <p class="lead">Customer: <strong>@Model.Order.CustomerName</strong></p>
+                <p>Total: @Model.Order.TotalAmount.ToString("C")</p>
+
+                <form method="post" class="mt-4">
+                    <input type="hidden" asp-for="Order.Id" />
+                    <button type="submit" class="btn btn-danger btn-lg" style="border-radius: 15px; padding: 10px 40px;">Yes, Delete</button>
+                    <a asp-page="./Index" class="btn btn-secondary btn-lg" style="border-radius: 15px; padding: 10px 40px;">Cancel</a>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

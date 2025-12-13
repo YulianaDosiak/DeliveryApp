@@ -1,0 +1,32 @@
+﻿@page
+@model DeliveryWebApp.Pages.Warehouses.DeleteModel
+
+@{
+    ViewData["Title"] = "Delete Warehouse";
+}
+
+<h1 class="text-center" style="color: #ff1493; font-weight: bold;">Delete Warehouse</h1>
+<hr style="border-top: 2px solid #ffb6c1;" />
+
+<div class="row justify-content-center">
+    <div class="col-md-6 text-center">
+        <div class="alert alert-danger shadow-sm" role="alert" style="background-color: #ffeef0; border-color: #ffb6c1; color: #d63384;">
+            <h3 class="alert-heading">Are you sure?</h3>
+            <p>You are about to delete the warehouse below. This action cannot be undone.</p>
+        </div>
+
+        <div class="card shadow-sm mb-4" style="border: 2px solid #ffb6c1;">
+            <div class="card-body" style="background-color: #fff0f5;">
+                <h4 class="card-title" style="color: #ff1493;">@Model.Warehouse.Name</h4>
+                <p class="card-text"><strong>Address:</strong> @Model.Warehouse.Address</p>
+                <p class="card-text"><strong>Phone:</strong> @Model.Warehouse.Phone</p>
+            </div>
+        </div>
+
+        <form method="post" class="d-flex justify-content-center gap-3">
+            <input type="hidden" asp-for="Warehouse.Id" />
+            <button type="submit" class="btn btn-danger shadow-sm" style="border-radius: 20px; padding: 8px 30px; font-weight: bold;">Delete Forever</button>
+            <a asp-page="./Index" class="btn btn-secondary shadow-sm" style="border-radius: 20px; padding: 8px 30px;">Cancel</a>
+        </form>
+    </div>
+</div>

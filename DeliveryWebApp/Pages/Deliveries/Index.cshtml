@@ -1,0 +1,76 @@
+﻿@page
+@model DeliveryWebApp.Pages.Deliveries.IndexModel
+@{
+    ViewData["Title"] = "Deliveries";
+}
+
+<div class="text-center mb-4">
+    <h1>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle;" />
+        <span style="color:#ff1493; font-weight: bold; margin: 0 10px;">Deliveries List</span>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+    </h1>
+</div>
+
+<div class="container">
+    <div class="d-flex justify-content-center mb-4">
+        <a asp-page="Create" class="btn text-white shadow-sm" style="background-color: #ff69b4; border-radius: 20px; padding: 10px 30px; font-weight: bold; border: 2px solid #ff1493;">
+            Create New Delivery
+        </a>
+    </div>
+
+    <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
+        <table class="table table-hover mb-0" style="background-color: #fff0f5;">
+            <thead style="background-color: #ff69b4; color: white;">
+                <tr>
+                    <th style="padding: 15px;">Order ID</th>
+                    <th style="padding: 15px;">Warehouse</th>
+                    <th style="padding: 15px;">Courier</th>
+                    <th style="padding: 15px;">Distance</th>
+                    <th style="padding: 15px;">Date</th>
+                    <th style="padding: 15px; text-align: center;">Status</th>
+                    <th style="padding: 15px; text-align: center;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.Deliveries)
+                {
+                    <tr style="border-bottom: 1px solid #ffc0cb;">
+                        <td style="vertical-align: middle; color: #4a4a4a; font-weight: bold;">#@item.OrderId</td>
+
+                        <td style="vertical-align: middle; color: #4a4a4a;">
+                            @(item.Warehouse != null ? item.Warehouse.Name : "-")
+                        </td>
+
+                        <td style="vertical-align: middle; color: #4a4a4a;">
+                            @(item.Courier != null ? item.Courier.Name : "-")
+                        </td>
+
+                        <td style="vertical-align: middle; color: #4a4a4a;">@item.DistanceKm km</td>
+                        <td style="vertical-align: middle; color: #4a4a4a;">@item.DeliveryDate.ToShortDateString()</td>
+
+                        <td style="vertical-align: middle; text-align: center;">
+                            @if (item.Status == "Delivered")
+                            {
+                                <span class="badge shadow-sm" style="background-color: #ff1493; border-radius: 10px; padding: 8px 12px;">Delivered</span>
+                            }
+                            else if (item.Status == "In Transit")
+                            {
+                                <span class="badge shadow-sm" style="background-color: #ff69b4; border-radius: 10px; padding: 8px 12px;">In Transit</span>
+                            }
+                            else
+                            {
+                                <span class="badge shadow-sm" style="background-color: #ffb6c1; color: #8b0000; border-radius: 10px; padding: 8px 12px;">@item.Status</span>
+                            }
+                        </td>
+
+                        <td style="vertical-align: middle; text-align: center;">
+                            <a asp-page="./Edit" asp-route-id="@item.Id" class="btn btn-sm text-white" style="background-color: #ff69b4; border: none; margin-right: 5px;">Edit</a>
+                            <a asp-page="./Delete" asp-route-id="@item.Id" class="btn btn-sm btn-outline-danger" style="border-color: #ff1493; color: #ff1493;">Delete</a>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+</div>

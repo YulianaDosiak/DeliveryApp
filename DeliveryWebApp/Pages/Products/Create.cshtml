@@ -1,35 +1,38 @@
 ﻿@page
 @model DeliveryWebApp.Pages.Products.CreateModel
 @{
-    ViewData["Title"] = "New Product";
+    ViewData["Title"] = "Create Product";
 }
 
-<h1 style="color:#ff1493">Add New Product</h1>
-<div class="row">
-    <div class="col-md-5">
-        <form method="post" style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #ffc1e3;">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<h2 class="text-center mb-4" style="color: #ff1493;">Create New Product</h2>
 
-            <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Product Name</label>
-                <input asp-for="Product.Name" class="form-control" />
-                <span asp-validation-for="Product.Name" class="text-danger"></span>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm" style="border-radius: 20px; border: 2px solid #ffc0cb;">
+            <div class="card-body p-4">
+                <form method="post">
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-bold" style="color: #d63384;">Product Name</label>
+                        <input asp-for="Product.Name" class="form-control" style="border-radius: 10px;" />
+                        <span asp-validation-for="Product.Name" class="text-danger"></span>
+                    </div>
+                    <div class="form-group mb-4">
+                        <label class="form-label fw-bold" style="color: #d63384;">Price</label>
+                        <input asp-for="Product.Price" class="form-control" type="number" step="0.01" style="border-radius: 10px;" />
+                        <span asp-validation-for="Product.Price" class="text-danger"></span>
+                    </div>
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-lg" style="background-color: #ff1493; color: white; border-radius: 15px; font-weight: bold;">Create</button>
+                        <a asp-page="Index" class="btn btn-outline-secondary" style="border-radius: 15px;">Back</a>
+                    </div>
+                </form>
             </div>
-
-            <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Price</label>
-                <input asp-for="Product.Price" class="form-control" />
-                <span asp-validation-for="Product.Price" class="text-danger"></span>
-            </div>
-
-            <button type="submit" class="btn btn-primary">Save Product</button>
-            <a asp-page="Index" class="btn btn-warning">Back</a>
-        </form>
+        </div>
     </div>
 </div>
-
 @section Scripts {
     @{
         await Html.RenderPartialAsync("_ValidationScriptsPartial");
     }
+
 }

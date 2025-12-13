@@ -1,0 +1,60 @@
+﻿@page
+@model DeliveryWebApp.Pages.Deliveries.CreateModel
+@{
+    ViewData["Title"] = "Create Delivery";
+}
+
+<h2 class="text-center" style="color: #ff1493; font-weight: bold;">Create New Delivery</h2>
+<hr style="border-top: 2px solid #ffb6c1;" />
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form method="post" class="p-4 shadow rounded" style="background-color: #fff0f5; border: 2px solid #ffb6c1;">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.OrderId" class="control-label" style="color: #d63384; font-weight: bold;">Select Order</label>
+                <select asp-for="Delivery.OrderId" class="form-control" asp-items="ViewBag.OrderId" style="border-color: #ff69b4;"></select>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.WarehouseId" class="control-label" style="color: #d63384; font-weight: bold;">Warehouse</label>
+                <select asp-for="Delivery.WarehouseId" class="form-control" asp-items="ViewBag.WarehouseId" style="border-color: #ff69b4;">
+                    <option value="">-- Select Warehouse --</option>
+                </select>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.CourierId" class="control-label" style="color: #d63384; font-weight: bold;">Courier</label>
+                <select asp-for="Delivery.CourierId" class="form-control" asp-items="ViewBag.CourierId" style="border-color: #ff69b4;">
+                    <option value="">-- Select Courier --</option>
+                </select>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.DistanceKm" class="control-label" style="color: #d63384; font-weight: bold;">Distance (km)</label>
+                <input asp-for="Delivery.DistanceKm" class="form-control" style="border-color: #ff69b4;" />
+                <span asp-validation-for="Delivery.DistanceKm" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.Status" class="control-label" style="color: #d63384; font-weight: bold;">Status</label>
+                <select asp-for="Delivery.Status" class="form-control" style="border-color: #ff69b4;">
+                    <option value="Pending">Pending</option>
+                    <option value="In Transit">In Transit</option>
+                    <option value="Delivered">Delivered</option>
+                </select>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Delivery.DeliveryDate" class="control-label" style="color: #d63384; font-weight: bold;">Date</label>
+                <input asp-for="Delivery.DeliveryDate" class="form-control" type="date" style="border-color: #ff69b4;" />
+            </div>
+
+            <div class="text-center mt-4">
+                <button type="submit" class="btn text-white shadow-sm" style="background-color: #ff69b4; border-radius: 20px; padding: 8px 30px; font-weight: bold;">Create</button>
+                <a asp-page="Index" class="btn btn-outline-secondary shadow-sm" style="border-radius: 20px; padding: 8px 30px;">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>

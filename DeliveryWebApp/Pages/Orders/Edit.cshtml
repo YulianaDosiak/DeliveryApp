@@ -1,7 +1,40 @@
-﻿
-namespace DeliveryWebApp.Pages.Orders
-{
-    public class Edit
-    {
-    }
+﻿@page
+@model DeliveryWebApp.Pages.Orders.EditModel
+@{
+    ViewData["Title"] = "Edit Order";
 }
+
+<h2 class="text-center mb-4" style="color: #ff1493;">Edit Order</h2>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm" style="border-radius: 20px; border: 2px solid #ffc0cb;">
+            <div class="card-body p-4">
+                <form method="post">
+                    <input type="hidden" asp-for="Order.Id" />
+
+                    <div class="form-group mb-3">
+                        <label class="fw-bold" style="color: #d63384;">Customer</label>
+                        <input class="form-control" value="@Model.Order.CustomerName" disabled style="border-radius: 10px;" />
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label class="fw-bold" style="color: #d63384;">Courier</label>
+                        <select asp-for="Order.CourierId" asp-items="Model.CourierList" class="form-select" style="border-radius: 10px;">
+                            <option value="">-- No Courier --</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group mb-4">
+                        <label class="fw-bold" style="color: #d63384;">Status</label>
+                        <select asp-for="Order.Status" asp-items="Model.StatusList" class="form-select" style="border-radius: 10px;"></select>
+                    </div>
+
+                    <div class="d-grid gap-2">
+                        <button type="submit" class="btn btn-lg" style="background-color: #ff1493; color: white; border-radius: 15px; font-weight: bold;">Save Changes</button>
+                        <a asp-page="./Index" class="btn btn-outline-secondary" style="border-radius: 15px;">Back</a>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+</div>

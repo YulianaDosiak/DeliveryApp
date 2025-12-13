@@ -1,37 +1,59 @@
 ﻿@page
 @model DeliveryWebApp.Pages.Warehouses.IndexModel
 @{
-    ViewData["Title"] = "Warehouses (ORM)";
+    ViewData["Title"] = "Warehouses";
 }
 
 <div class="text-center mb-4">
-    <h1 style="color:#ff1493; font-weight: bold;">Warehouses List</h1>
-    <p class="text-muted">Data loaded via Entity Framework Core (ORM)</p>
+    <h1>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle;" />
+        <span style="color:#ff1493; font-weight: bold; margin: 0 10px;">Warehouses List</span>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+    </h1>
 </div>
 
 <div class="container">
+    <div class="d-flex justify-content-between mb-3 align-items-center">
+        <a asp-page="Create" class="btn btn-lg shadow-sm"
+           style="background-color: #ff1493; color: white; border-radius: 25px; font-weight: bold; padding: 10px 25px;">
+            Add New Warehouse
+        </a>
+
+    </div>
+
     <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
         <table class="table table-hover mb-0" style="background-color: #fff0f5;">
             <thead style="background-color: #ff69b4; color: white;">
                 <tr>
-                    <th style="padding: 15px;">ID</th>
-                    <th style="padding: 15px;">Warehouse Name</th>
-                    <th style="padding: 15px;">Address</th>
-                    <th style="padding: 15px;">Phone</th>
+                    <th style="padding: 15px; font-size: 1.1rem;">Name</th>
+                    <th style="padding: 15px; font-size: 1.1rem;">Address</th>
+                    <th style="padding: 15px; font-size: 1.1rem;">Phone</th>
+                    <th style="padding: 15px; font-size: 1.1rem; text-align: center;">Actions</th>
                 </tr>
             </thead>
             <tbody>
-                @if (Model.Warehouses != null)
+                @foreach (var item in Model.Warehouses)
                 {
-                    @foreach (var item in Model.Warehouses)
-                    {
-                        <tr style="border-bottom: 1px solid #ffc0cb;">
-                            <td>@item.Id</td>
-                            <td style="font-weight: bold; color: #d63384;">@item.Name</td>
-                            <td>@item.Address</td>
-                            <td>@item.Phone</td>
-                        </tr>
-                    }
+                    <tr style="border-bottom: 1px solid #ffc0cb;">
+                        <td style="vertical-align: middle; color: #4a4a4a; font-weight: 500;">@Html.DisplayFor(modelItem => item.Name)</td>
+                        <td style="vertical-align: middle; color: #4a4a4a;">@Html.DisplayFor(modelItem => item.Address)</td>
+                        <td style="vertical-align: middle; color: #4a4a4a;">@Html.DisplayFor(modelItem => item.Phone)</td>
+
+                        <td style="vertical-align: middle; text-align: center;">
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a asp-page="./Edit" asp-route-id="@item.Id"
+                                   class="btn shadow-sm"
+                                   style="background-color: #ffb6c1; color: #8b0000; border-radius: 20px; font-weight: bold; padding: 5px 20px;">
+                                    Edit
+                                </a>
+                                <a asp-page="./Delete" asp-route-id="@item.Id"
+                                   class="btn shadow-sm"
+                                   style="background-color: #ff69b4; color: white; border-radius: 20px; font-weight: bold; padding: 5px 20px;">
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
                 }
             </tbody>
         </table>

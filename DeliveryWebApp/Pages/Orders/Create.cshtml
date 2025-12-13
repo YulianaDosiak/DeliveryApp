@@ -1,41 +1,58 @@
 ﻿@page
 @model DeliveryWebApp.Pages.Orders.CreateModel
 @{
-    ViewData["Title"] = "Create Order";
+    ViewData["Title"] = "New Order";
 }
 
-<h1 style="color:#ff1493">Create New Order</h1>
-<div class="row">
-    <div class="col-md-5">
-        <form method="post" style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #ffc1e3;">
-            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+<h2 class="text-center mb-4" style="color: #ff1493;">Create New Order</h2>
 
-            <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Select Customer</label>
-                <select asp-for="Order.CustomerId" asp-items="Model.CustomerList" class="form-control">
-                    <option value="">-- Choose Customer --</option>
-                </select>
-                <span asp-validation-for="Order.CustomerId" class="text-danger"></span>
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="card shadow-sm" style="border-radius: 20px; border: 2px solid #ffc0cb;">
+            <div class="card-body p-4">
+                <form method="post">
+                    <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-bold" style="color: #d63384;">Select Customer</label>
+                        <select asp-for="CustomerId" asp-items="Model.CustomerList" class="form-select" style="border-radius: 10px;">
+                            <option value="">-- Choose Customer --</option>
+                        </select>
+                    </div>
+
+                    <div class="form-group mb-3">
+                        <label class="form-label fw-bold" style="color: #d63384;">Assign Courier (Optional)</label>
+                        <select asp-for="CourierId" asp-items="Model.CourierList" class="form-select" style="border-radius: 10px;">
+                            <option value="">-- No Courier (Yet) --</option>
+                        </select>
+                    </div>
+
+                    <hr style="color: #ff69b4;" />
+                    <h5 style="color: #ff69b4;">First Product</h5>
+
+                    <div class="row">
+                        <div class="col-8">
+                            <div class="form-group mb-3">
+                                <label class="form-label fw-bold" style="color: #d63384;">Product</label>
+                                <select asp-for="ProductId" asp-items="Model.ProductList" class="form-select" style="border-radius: 10px;">
+                                    <option value="">-- Choose Product --</option>
+                                </select>
+                            </div>
+                        </div>
+                        <div class="col-4">
+                            <div class="form-group mb-3">
+                                <label class="form-label fw-bold" style="color: #d63384;">Qty</label>
+                                <input asp-for="Quantity" class="form-control" type="number" min="1" value="1" style="border-radius: 10px;" />
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="d-grid gap-2 mt-4">
+                        <button type="submit" class="btn btn-lg" style="background-color: #ff1493; color: white; border-radius: 15px; font-weight: bold;">Place Order</button>
+                        <a asp-page="Index" class="btn btn-outline-secondary" style="border-radius: 15px;">Back</a>
+                    </div>
+                </form>
             </div>
-
-            <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Assign Courier</label>
-                <select asp-for="Order.CourierId" asp-items="Model.CourierList" class="form-control">
-                    <option value="">-- No Courier --</option>
-                </select>
-            </div>
-
-            <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Initial Status</label>
-                <select asp-for="Order.Status" class="form-control">
-                    <option value="Pending">Pending</option>
-                    <option value="Cooking">Cooking</option>
-                    <option value="Delivering">Delivering</option>
-                </select>
-            </div>
-
-            <button type="submit" class="btn btn-primary">Create & Add Products</button>
-            <a asp-page="Index" class="btn btn-warning">Back</a>
-        </form>
+        </div>
     </div>
 </div>

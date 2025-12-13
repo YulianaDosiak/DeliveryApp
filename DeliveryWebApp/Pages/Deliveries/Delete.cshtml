@@ -1,0 +1,47 @@
+﻿@page
+@model DeliveryWebApp.Pages.Deliveries.DeleteModel
+@{
+    ViewData["Title"] = "Delete Delivery";
+}
+
+<h2 class="text-center" style="color: #ff1493; font-weight: bold;">Delete Delivery</h2>
+<hr style="border-top: 2px solid #ffb6c1;" />
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <div class="alert alert-danger text-center shadow-sm" style="background-color: #ffeef0; border-color: #ffb6c1; color: #d63384;">
+            <h4>Are you sure you want to delete this delivery?</h4>
+            <p>This action cannot be undone.</p>
+        </div>
+
+        <div class="card shadow-sm p-4" style="border: 2px solid #ffb6c1; background-color: #fff0f5;">
+            <dl class="row">
+                <dt class="col-sm-4" style="color: #d63384;">Order ID</dt>
+                <dd class="col-sm-8">#@Model.Delivery.OrderId</dd>
+
+                <dt class="col-sm-4" style="color: #d63384;">Warehouse</dt>
+                <dd class="col-sm-8">@(Model.Delivery.Warehouse?.Name ?? "-")</dd>
+
+                <dt class="col-sm-4" style="color: #d63384;">Courier</dt>
+                <dd class="col-sm-8">@(Model.Delivery.Courier?.Name ?? "-")</dd>
+
+                <dt class="col-sm-4" style="color: #d63384;">Distance</dt>
+                <dd class="col-sm-8">@Model.Delivery.DistanceKm km</dd>
+
+                <dt class="col-sm-4" style="color: #d63384;">Date</dt>
+                <dd class="col-sm-8">@Model.Delivery.DeliveryDate.ToShortDateString()</dd>
+
+                <dt class="col-sm-4" style="color: #d63384;">Status</dt>
+                <dd class="col-sm-8">
+                    <span class="badge" style="background-color: #ff69b4;">@Model.Delivery.Status</span>
+                </dd>
+            </dl>
+
+            <form method="post" class="text-center mt-3 d-flex justify-content-center gap-3">
+                <input type="hidden" asp-for="Delivery.Id" />
+                <button type="submit" class="btn btn-danger shadow-sm" style="border-radius: 20px; padding: 8px 30px; font-weight: bold;">Delete Forever</button>
+                <a asp-page="./Index" class="btn btn-secondary shadow-sm" style="border-radius: 20px; padding: 8px 30px;">Cancel</a>
+            </form>
+        </div>
+    </div>
+</div>

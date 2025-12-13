@@ -1,4 +1,5 @@
 ﻿using System.ComponentModel.DataAnnotations;
+using System.ComponentModel.DataAnnotations.Schema;
 
 namespace DeliveryWebApp.Models
 {
@@ -9,8 +10,9 @@ namespace DeliveryWebApp.Models
         [Required(ErrorMessage = "Name is required")]
         public string Name { get; set; } = string.Empty;
 
-        [Required(ErrorMessage = "Phone is required")]
-        [Phone(ErrorMessage = "Invalid phone format")]
+        [Column("phone")]
+        [Required(ErrorMessage = "Phone number is required")]
+        [Display(Name = "Phone Number")]
         public string Phone { get; set; } = string.Empty;
 
         [Required(ErrorMessage = "Address is required")]

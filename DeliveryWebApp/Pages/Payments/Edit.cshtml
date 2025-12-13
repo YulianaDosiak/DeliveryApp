@@ -1,0 +1,65 @@
+﻿@page
+@model DeliveryWebApp.Pages.Payments.EditModel
+@{
+    ViewData["Title"] = "Edit Payment";
+}
+
+<h2 class="text-center" style="color: #ff1493; font-weight: bold;">Edit Payment</h2>
+<hr style="border-top: 2px solid #ffb6c1;" />
+
+<div class="row justify-content-center">
+    <div class="col-md-6">
+        <form method="post" class="p-4 shadow rounded" style="background-color: #fff0f5; border: 2px solid #ffb6c1;">
+            <div asp-validation-summary="ModelOnly" class="text-danger"></div>
+            <input type="hidden" asp-for="Payment.Id" />
+
+            <div class="form-group mb-3">
+                <label asp-for="Payment.OrderId" class="control-label" style="color: #d63384; font-weight: bold;"></label>
+                <input asp-for="Payment.OrderId" class="form-control" style="border-color: #ff69b4;" />
+                <span asp-validation-for="Payment.OrderId" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Payment.Amount" class="control-label" style="color: #d63384; font-weight: bold;"></label>
+                <input asp-for="Payment.Amount" class="form-control" type="number" step="0.01" style="border-color: #ff69b4;" />
+                <span asp-validation-for="Payment.Amount" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Payment.Method" class="control-label" style="color: #d63384; font-weight: bold;"></label>
+                <select asp-for="Payment.Method" class="form-control" style="border-color: #ff69b4;">
+                    <option value="Cash">Cash</option>
+                    <option value="Card">Card</option>
+                </select>
+                <span asp-validation-for="Payment.Method" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Payment.Status" class="control-label" style="color: #d63384; font-weight: bold;"></label>
+                <select asp-for="Payment.Status" class="form-control" style="border-color: #ff69b4;">
+                    <option value="Pending">Pending</option>
+                    <option value="Paid">Paid</option>
+                    <option value="Completed">Completed</option>
+                </select>
+                <span asp-validation-for="Payment.Status" class="text-danger"></span>
+            </div>
+
+            <div class="form-group mb-3">
+                <label asp-for="Payment.PaymentDate" class="control-label" style="color: #d63384; font-weight: bold;"></label>
+                <input asp-for="Payment.PaymentDate" class="form-control" type="date" style="border-color: #ff69b4;" />
+                <span asp-validation-for="Payment.PaymentDate" class="text-danger"></span>
+            </div>
+
+            <div class="form-group text-center mt-4">
+                <button type="submit" class="btn text-white shadow-sm" style="background-color: #ff69b4; border-radius: 20px; padding: 8px 30px; font-weight: bold;">Save</button>
+                <a asp-page="./Index" class="btn btn-outline-secondary shadow-sm" style="border-radius: 20px; padding: 8px 30px;">Cancel</a>
+            </div>
+        </form>
+    </div>
+</div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}
