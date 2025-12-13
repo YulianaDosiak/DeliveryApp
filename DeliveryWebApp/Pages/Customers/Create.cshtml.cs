@@ -14,8 +14,17 @@ namespace DeliveryWebApp.Pages.Customers
         public IActionResult OnPost()
         {
             if (!ModelState.IsValid) return Page();
+
+            if (_db.CustomerExists(Customer.Phone))
+            {
+                ModelState.AddModelError("Customer.Phone", "A client with such a phone already exists!");
+                return Page();
+            }
+
             _db.CreateCustomer(Customer);
             return RedirectToPage("Index");
         }
+
+
     }
 }

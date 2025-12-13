@@ -4,24 +4,103 @@
     ViewData["Title"] = "Customers";
 }
 
-<h1 class="text-center" style="color:#ff1493">Customers List 💖</h1>
-<p><a asp-page="Create" class="btn btn-primary">Add New Customer</a></p>
+<div class="text-center mb-4">
+    <h1>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle;" />
+        <span style="color:#ff1493; font-weight: bold; margin: 0 10px;">Customers List</span>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+    </h1>
+</div>
 
-<table class="table table-striped">
-    <thead><tr><th>ID</th><th>Name</th><th>Phone</th><th>Actions</th></tr></thead>
-    <tbody>
-        @foreach (var c in Model.Customers)
-        {
-            <tr>
-                <td>@c.Id</td>
-                <td>@c.Name</td>
-                <td>@c.Phone</td>
-                <td>
-                    <form method="post" asp-page-handler="Delete" asp-route-id="@c.Id" style="display:inline;">
-                        <button class="btn btn-sm btn-danger">Delete</button>
-                    </form>
-                </td>
-            </tr>
-        }
-    </tbody>
-</table>
+<div class="container">
+    <div class="d-flex justify-content-between mb-3 align-items-center">
+        <a asp-page="Create" class="btn btn-lg shadow-sm"
+           style="background-color: #ff1493; color: white; border-radius: 25px; font-weight: bold; padding: 10px 25px;">
+            Add New Customer
+        </a>
+
+        <form method="get" class="d-flex align-items-center">
+            <input type="text" name="SearchString" value="@Model.SearchString" class="form-control me-2 shadow-sm"
+                   placeholder="Search name..."
+                   style="border: 2px solid #ffc0cb; border-radius: 20px; padding-left: 15px;" />
+
+            <button type="submit" class="btn shadow-sm" style="background-color: white; color: #ff1493; border: 2px solid #ff1493; border-radius: 20px; font-weight: bold;">Search</button>
+
+            @if (!string.IsNullOrEmpty(Model.SearchString))
+            {
+                <a asp-page="./Index" class="btn btn-outline-secondary ms-2 shadow-sm" style="border-radius: 20px;">X</a>
+            }
+        </form>
+    </div>
+
+    <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
+        <table class="table table-hover mb-0" style="background-color: #fff0f5;">
+            <thead style="background-color: #ff69b4; color: white;">
+                <tr>
+                    <th style="padding: 15px; font-size: 1.1rem;">Name</th>
+                    <th style="padding: 15px; font-size: 1.1rem;">Phone</th>
+                    <th style="padding: 15px; font-size: 1.1rem;">Address</th>
+                    <th style="padding: 15px; font-size: 1.1rem; text-align: center;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var c in Model.Customers)
+                {
+                    <tr style="border-bottom: 1px solid #ffc0cb;">
+                        <td style="vertical-align: middle; color: #4a4a4a; font-weight: 500;">@c.Name</td>
+                        <td style="vertical-align: middle; color: #4a4a4a;">@c.Phone</td>
+                        <td style="vertical-align: middle; color: #4a4a4a;">@c.Address</td>
+
+                        <td style="vertical-align: middle; text-align: center;">
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a asp-page="./Edit" asp-route-id="@c.Id"
+                                   class="btn shadow-sm"
+                                   style="background-color: #ffb6c1; color: #8b0000; border-radius: 20px; font-weight: bold; padding: 5px 20px;">
+                                    Edit
+                                </a>
+                                <a asp-page="./Delete" asp-route-id="@c.Id"
+                                   class="btn shadow-sm"
+                                   style="background-color: #ff69b4; color: white; border-radius: 20px; font-weight: bold; padding: 5px 20px;">
+                                    Delete
+                                </a>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-center mt-4">
+        <nav>
+            <ul class="pagination align-items-center" style="gap: 5px;">
+                <li class="page-item @(Model.PageIndex <= 1 ? "disabled" : "")">
+                    <a class="page-link shadow-sm"
+                       asp-page="./Index"
+                       asp-route-PageIndex="@(Model.PageIndex - 1)"
+                       asp-route-SearchString="@Model.SearchString"
+                       style="border-radius: 10px; color: #ff69b4; border: 1px solid #ffc0cb; font-weight: 500;">
+                        Previous
+                    </a>
+                </li>
+
+                <li class="page-item disabled">
+                    <span class="page-link shadow-sm"
+                          style="background-color: #ff69b4; color: white; border-color: #ff69b4; border-radius: 10px; font-weight: bold;">
+                        Page @Model.PageIndex of @Model.TotalPages
+                    </span>
+                </li>
+
+                <li class="page-item @(Model.PageIndex >= Model.TotalPages ? "disabled" : "")">
+                    <a class="page-link shadow-sm"
+                       asp-page="./Index"
+                       asp-route-PageIndex="@(Model.PageIndex + 1)"
+                       asp-route-SearchString="@Model.SearchString"
+                       style="border-radius: 10px; color: #ff69b4; border: 1px solid #ffc0cb; font-weight: 500;">
+                        Next
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>

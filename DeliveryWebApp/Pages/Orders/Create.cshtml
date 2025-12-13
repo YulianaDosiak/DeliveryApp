@@ -4,7 +4,7 @@
     ViewData["Title"] = "Create Order";
 }
 
-<h1 style="color:#ff1493">Create Order</h1>
+<h1 style="color:#ff1493">Create New Order</h1>
 <div class="row">
     <div class="col-md-5">
         <form method="post" style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #ffc1e3;">
@@ -13,7 +13,7 @@
             <div class="mb-3">
                 <label class="form-label" style="font-weight:bold; color:#c71585">Select Customer</label>
                 <select asp-for="Order.CustomerId" asp-items="Model.CustomerList" class="form-control">
-                    <option value="">-- Choose a Customer --</option>
+                    <option value="">-- Choose Customer --</option>
                 </select>
                 <span asp-validation-for="Order.CustomerId" class="text-danger"></span>
             </div>
@@ -21,22 +21,20 @@
             <div class="mb-3">
                 <label class="form-label" style="font-weight:bold; color:#c71585">Assign Courier</label>
                 <select asp-for="Order.CourierId" asp-items="Model.CourierList" class="form-control">
-                    <option value="">-- No Courier (Yet) --</option>
+                    <option value="">-- No Courier --</option>
                 </select>
             </div>
 
             <div class="mb-3">
-                <label class="form-label" style="font-weight:bold; color:#c71585">Status</label>
+                <label class="form-label" style="font-weight:bold; color:#c71585">Initial Status</label>
                 <select asp-for="Order.Status" class="form-control">
-                    <option value="Очікує">Pending (Очікує)</option>
-                    <option value="Готується">Cooking (Готується)</option>
-                    <option value="В дорозі">Delivering (В дорозі)</option>
-                    <option value="Доставлено">Completed (Доставлено)</option>
-                    <option value="Скасовано">Canceled (Скасовано)</option>
+                    <option value="Pending">Pending</option>
+                    <option value="Cooking">Cooking</option>
+                    <option value="Delivering">Delivering</option>
                 </select>
             </div>
 
-            <button type="submit" class="btn btn-primary">Create Order</button>
+            <button type="submit" class="btn btn-primary">Create & Add Products</button>
             <a asp-page="Index" class="btn btn-warning">Back</a>
         </form>
     </div>

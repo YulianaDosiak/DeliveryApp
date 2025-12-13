@@ -9,33 +9,37 @@ namespace DeliveryWebApp.Pages.Orders
     public class CreateModel : PageModel
     {
         private readonly DatabaseService _db;
-        [BindProperty] public Order Order { get; set; } = new();
+
+        [BindProperty]
+        public Order Order { get; set; } = new();
+
         public SelectList CustomerList { get; set; }
         public SelectList CourierList { get; set; }
 
-        public CreateModel(DatabaseService db) => _db = db;
+        public CreateModel(DatabaseService db)
+        {
+            _db = db;
+        }
 
         public void OnGet()
         {
-            var customers = _db.GetAllCustomers();
-            var couriers = _db.GetAllCouriers();
-            CustomerList = new SelectList(customers, "Id", "Name");
-            CourierList = new SelectList(couriers, "Id", "Name");
+            CustomerList = new SelectList(_db.GetAllCustomers(), "Id", "Name");
+            CourierList = new SelectList(_db.GetAllCouriers(), "Id", "Name");
         }
 
         public IActionResult OnPost()
         {
-            if (Order.CustomerId == 0)
-            {
-                ModelState.AddModelError("Order.CustomerId", "Please select a customer!");
-            }
             if (!ModelState.IsValid)
             {
-                OnGet(); // Reload lists
+                OnGet();
                 return Page();
             }
+
             _db.CreateOrder(Order);
-            return RedirectToPage("Index");
+
+            int newOrderId = _db.GetLastOrderId();
+
+            return RedirectToPage("Details", new { id = newOrderId });
         }
     }
 }

@@ -4,28 +4,102 @@
     ViewData["Title"] = "Orders";
 }
 
-<h1 class="text-center" style="color:#ff1493">Orders List 📦</h1>
-<p><a asp-page="Create" class="btn btn-primary">Create Order</a></p>
+<div class="text-center mb-4">
+    <h1>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle;" />
+        <span style="color:#ff1493; font-weight: bold; margin: 0 10px;">Orders History</span>
+        <img src="~/images/kitty_head.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+    </h1>
+</div>
 
-<table class="table table-striped">
-    <thead>
-        <tr><th>ID</th><th>Date</th><th>Customer</th><th>Courier</th><th>Status</th><th>Action</th></tr>
-    </thead>
-    <tbody>
-        @foreach (var o in Model.Orders)
-        {
-            <tr>
-                <td>@o.Id</td>
-                <td>@o.OrderDate.ToShortDateString()</td>
-                <td style="font-weight:bold; color:#d63384">@o.CustomerName</td>
-                <td>@o.CourierName</td>
-                <td><span class="badge bg-info text-dark">@o.Status</span></td>
-                <td>
-                    <form method="post" asp-page-handler="Delete" asp-route-id="@o.Id">
-                        <button class="btn btn-sm btn-danger">Delete</button>
-                    </form>
-                </td>
-            </tr>
-        }
-    </tbody>
-</table>
+<div class="container">
+    <div class="d-flex justify-content-between mb-3 align-items-center">
+        <a asp-page="Create" class="btn btn-lg shadow-sm"
+           style="background-color: #ff1493; color: white; border-radius: 25px; font-weight: bold; padding: 10px 25px;">
+            + Create New Order
+        </a>
+    </div>
+
+    <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
+        <table class="table table-hover mb-0" style="background-color: #fff0f5;">
+            <thead style="background-color: #ff69b4; color: white;">
+                <tr>
+                    <th style="padding: 15px;">Date</th>
+                    <th style="padding: 15px;">Customer</th>
+                    <th style="padding: 15px;">Courier</th>
+                    <th style="padding: 15px;">Total Price</th>
+                    <th style="padding: 15px;">Status</th>
+                    <th style="padding: 15px; text-align: center;">Actions</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var order in Model.Orders)
+                {
+                    <tr style="border-bottom: 1px solid #ffc0cb;">
+                        <td style="vertical-align: middle;">@order.OrderDate.ToShortDateString()</td>
+                        <td style="vertical-align: middle; font-weight: 500; color: #d63384;">@order.CustomerName</td>
+                        <td style="vertical-align: middle;">@order.CourierName</td>
+
+                        <td style="vertical-align: middle; font-weight: bold;">@order.TotalAmount.ToString("C")</td>
+
+                        <td style="vertical-align: middle;">
+                            @if (order.Status == "Completed" || order.Status == "Delivered")
+                            {
+                                <span class="badge" style="background-color: #20c997;">@order.Status</span>
+                            }
+                            else if (order.Status == "Canceled")
+                            {
+                                <span class="badge" style="background-color: #dc3545;">@order.Status</span>
+                            }
+                            else
+                            {
+                                <span class="badge" style="background-color: #ffc107; color: black;">@order.Status</span>
+                            }
+                        </td>
+
+                        <td style="vertical-align: middle; text-align: center;">
+                            <div class="d-flex gap-2 justify-content-center">
+                                <a asp-page="Details" asp-route-id="@order.Id" class="btn btn-sm btn-info text-white" style="border-radius: 20px;">Details</a>
+                                <a asp-page="Edit" asp-route-id="@order.Id" class="btn btn-sm btn-warning" style="border-radius: 20px;">Edit</a>
+                                <form method="post" asp-page-handler="Delete" asp-route-id="@order.Id" onsubmit="return confirm('Are you sure?');">
+                                    <button type="submit" class="btn btn-sm btn-danger" style="border-radius: 20px;">Delete</button>
+                                </form>
+                            </div>
+                        </td>
+                    </tr>
+                }
+            </tbody>
+        </table>
+    </div>
+
+    <div class="d-flex justify-content-center mt-4">
+        <nav>
+            <ul class="pagination align-items-center" style="gap: 5px;">
+                <li class="page-item @(Model.PageIndex <= 1 ? "disabled" : "")">
+                    <a class="page-link shadow-sm"
+                       asp-page="./Index"
+                       asp-route-PageIndex="@(Model.PageIndex - 1)"
+                       style="border-radius: 10px; color: #ff69b4; border: 1px solid #ffc0cb; font-weight: 500;">
+                        Previous
+                    </a>
+                </li>
+
+                <li class="page-item disabled">
+                    <span class="page-link shadow-sm"
+                          style="background-color: #ff69b4; color: white; border-color: #ff69b4; border-radius: 10px; font-weight: bold;">
+                        Page @Model.PageIndex of @Model.TotalPages
+                    </span>
+                </li>
+
+                <li class="page-item @(Model.PageIndex >= Model.TotalPages ? "disabled" : "")">
+                    <a class="page-link shadow-sm"
+                       asp-page="./Index"
+                       asp-route-PageIndex="@(Model.PageIndex + 1)"
+                       style="border-radius: 10px; color: #ff69b4; border: 1px solid #ffc0cb; font-weight: 500;">
+                        Next
+                    </a>
+                </li>
+            </ul>
+        </nav>
+    </div>
+</div>

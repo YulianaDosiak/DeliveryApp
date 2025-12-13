@@ -1,29 +1,35 @@
 ﻿@page
 @model DeliveryWebApp.Pages.Products.CreateModel
 @{
-    ViewData["Title"] = "Create Product";
+    ViewData["Title"] = "New Product";
 }
 
-<h1>Add New Product</h1>
-<hr />
+<h1 style="color:#ff1493">Add New Product</h1>
 <div class="row">
-    <div class="col-md-4">
-        <form method="post">
+    <div class="col-md-5">
+        <form method="post" style="background: white; padding: 20px; border-radius: 15px; border: 2px solid #ffc1e3;">
             <div asp-validation-summary="ModelOnly" class="text-danger"></div>
-            <div class="form-group mb-3">
-                <label asp-for="Product.Name" class="control-label">Product Name</label>
+
+            <div class="mb-3">
+                <label class="form-label" style="font-weight:bold; color:#c71585">Product Name</label>
                 <input asp-for="Product.Name" class="form-control" />
                 <span asp-validation-for="Product.Name" class="text-danger"></span>
             </div>
-            <div class="form-group mb-3">
-                <label asp-for="Product.Price" class="control-label">Price</label>
+
+            <div class="mb-3">
+                <label class="form-label" style="font-weight:bold; color:#c71585">Price</label>
                 <input asp-for="Product.Price" class="form-control" />
                 <span asp-validation-for="Product.Price" class="text-danger"></span>
             </div>
-            <div class="form-group">
-                <input type="submit" value="Create" class="btn btn-success" />
-                <a asp-page="Index" class="btn btn-secondary">Back to List</a>
-            </div>
+
+            <button type="submit" class="btn btn-primary">Save Product</button>
+            <a asp-page="Index" class="btn btn-warning">Back</a>
         </form>
     </div>
 </div>
+
+@section Scripts {
+    @{
+        await Html.RenderPartialAsync("_ValidationScriptsPartial");
+    }
+}

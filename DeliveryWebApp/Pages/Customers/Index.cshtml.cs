@@ -8,16 +8,26 @@ namespace DeliveryWebApp.Pages.Customers
     public class IndexModel : PageModel
     {
         private readonly DatabaseService _db;
-        public List<Customer> Customers { get; set; } = new();
 
         public IndexModel(DatabaseService db) => _db = db;
 
-        public void OnGet() => Customers = _db.GetAllCustomers();
+        public List<Customer> Customers { get; set; } = new();
 
-        public IActionResult OnPostDelete(int id)
+        [BindProperty(SupportsGet = true)]
+        public string SearchString { get; set; }
+
+        [BindProperty(SupportsGet = true)]
+        public int PageIndex { get; set; } = 1;
+        public int TotalPages { get; set; }
+
+        public void OnGet()
         {
-            _db.DeleteCustomer(id);
-            return RedirectToPage();
+            int pageSize = 10;
+
+            int totalCount = _db.GetTotalCustomersCount(SearchString);
+            TotalPages = (int)Math.Ceiling(totalCount / (double)pageSize);
+
+            Customers = _db.GetCustomers(SearchString, PageIndex, pageSize);
         }
     }
 }

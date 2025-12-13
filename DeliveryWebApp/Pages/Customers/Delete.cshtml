@@ -1,0 +1,37 @@
+﻿@page
+@model DeliveryWebApp.Pages.Customers.DeleteModel
+@{
+    ViewData["Title"] = "Delete Customer";
+}
+
+<h1 class="text-danger">Delete Customer</h1>
+<h3>Are you sure you want to delete this customer?</h3>
+
+<div class="card border-danger mb-3" style="max-width: 500px;">
+    <div class="card-header">Details</div>
+    <div class="card-body text-danger">
+        <h5 class="card-title">@Model.Customer.Name</h5>
+        <p class="card-text">Phone: @Model.Customer.Phone</p>
+        <p class="card-text">Address: @Model.Customer.Address</p>
+
+        <hr />
+        @if (Model.OrderCount > 0)
+        {
+            <div class="alert alert-warning">
+                <strong>WARNING!</strong> This customer has <strong>@Model.OrderCount</strong> orders.
+                <br />
+                If you click "Delete", all these orders will be permanently lost as well!
+            </div>
+        }
+        else
+        {
+            <p class="text-success">This customer has no active orders. It is safe to delete.</p>
+        }
+    </div>
+</div>
+
+<form method="post">
+    <input type="hidden" name="id" value="@Model.Customer.Id" />
+    <button type="submit" class="btn btn-danger">Yes, Delete All</button>
+    <a asp-page="./Index" class="btn btn-secondary">Cancel</a>
+</form>

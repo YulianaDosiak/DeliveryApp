@@ -1,12 +1,16 @@
 using DeliveryWebApp.Services;
+using Microsoft.EntityFrameworkCore;
 
 var builder = WebApplication.CreateBuilder(args);
 
-// add services to the container.
-builder.Services.AddRazorPages();
-builder.Services.AddSingleton<DatabaseService>();
+builder.Services.AddScoped<DeliveryWebApp.Services.DatabaseService>();
 
+builder.Services.AddDbContext<DeliveryWebApp.Data.AppDbContext>(options =>
+    options.UseNpgsql(builder.Configuration.GetConnectionString("DefaultConnection")));
+
+builder.Services.AddRazorPages();
 var app = builder.Build();
+
 
 // configure the HTTP request pipeline.
 if (!app.Environment.IsDevelopment())
