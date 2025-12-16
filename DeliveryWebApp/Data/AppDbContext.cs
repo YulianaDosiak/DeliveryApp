@@ -11,6 +11,12 @@ namespace DeliveryWebApp.Data
             AppContext.SetSwitch("Npgsql.EnableLegacyTimestampBehavior", true);
         }
 
+
+
+
+
+
+
         public DbSet<Customer> Customers { get; set; }
         public DbSet<Courier> Couriers { get; set; }
         public DbSet<Product> Products { get; set; }
