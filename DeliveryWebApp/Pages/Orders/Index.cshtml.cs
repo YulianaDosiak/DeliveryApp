@@ -1,12 +1,9 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.AspNetCore.Mvc.Rendering;
 using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
 using Microsoft.EntityFrameworkCore;
-using System;
-using System.Collections.Generic;
-using System.Linq;
-using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Orders
 {
@@ -25,12 +22,25 @@ namespace DeliveryWebApp.Pages.Orders
         public string? SearchString { get; set; }
 
         [BindProperty(SupportsGet = true)]
+        public string? StatusFilter { get; set; }
+
+        public SelectList StatusList { get; set; }
+   
+
+        [BindProperty(SupportsGet = true)]
         public int PageIndex { get; set; } = 1;
 
         public int TotalPages { get; set; }
 
         public async Task OnGetAsync()
         {
+            var statuses = Enum.GetValues(typeof(OrderStatus))
+                               .Cast<OrderStatus>()
+                               .Select(s => s.ToString())
+                               .ToList();
+
+            StatusList = new SelectList(statuses);
+
             const int pageSize = 10;
 
             IQueryable<OrderDetailsViewModel> query =
@@ -40,6 +50,10 @@ namespace DeliveryWebApp.Pages.Orders
             {
                 query = query.Where(o =>
                     o.CustomerName.ToLower().Contains(SearchString.ToLower()));
+            }
+            if (!string.IsNullOrWhiteSpace(StatusFilter))
+            {
+                query = query.Where(o => o.OrderStatus == StatusFilter);
             }
 
             int totalCount = await query.CountAsync();
