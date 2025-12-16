@@ -3,16 +3,130 @@
   "WorkspaceRootPath": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\",
   "Documents": [
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\reports\\statistics.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\reports\\statistics.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\payments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\productsalesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\data\\appdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\services\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\orderstatus.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -24,43 +138,7 @@
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\orderdetailsviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\details.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\details.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\delete.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\orders\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\payment.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\payments\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\payments\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\deliveries\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
@@ -75,46 +153,13 @@
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\shared\\_layout.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\shared\\_layout.cshtml.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\index.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\edit.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\warehouses\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\products\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\payments\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -150,16 +195,10 @@
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\delete.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\create.cshtml.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\customers\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\productsalesviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\models\\warehouse.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -207,15 +246,6 @@
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\deliveries\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\error.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\privacy.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Migrations\\20251213175051_AddWarehousesTable.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
@@ -226,35 +256,11 @@
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\deliverywebapp.csproj||{FA3CD31E-987B-443A-9B81-186104E8DAC1}|"
     },
     {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\wwwroot\\css\\site.css||{A5401142-F49D-43DB-90B1-F57BA349E55C}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\pages\\shared\\_validationscriptspartial.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:models\\customer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:databaseservice.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
       "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
-    },
-    {
-      "AbsoluteMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliveryapp\\models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
-      "RelativeMoniker": "D:0:0:{CB7595B9-67B0-4E4F-99E5-C9DE8BD5F53B}|DeliveryApp.csproj|solutionrelative:models\\order.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
     },
     {
       "AbsoluteMoniker": "D:0:0:{377ABEA9-A467-4275-9B4A-2B166D04983B}|..\\DeliveryWebApp\\DeliveryWebApp.csproj|c:\\users\\\u043F\u043A\\desktop\\5term\\pgadmin\\deliverywebapp\\migrations\\20251213175921_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
@@ -267,187 +273,158 @@
       "DocumentGroups": [
         {
           "DockedHeight": 73,
-          "SelectedChildIndex": 6,
+          "SelectedChildIndex": 3,
           "Children": [
             {
               "$type": "Bookmark",
               "Name": "ST:9:0:{d212f56b-c48a-434c-a121-1c5d80b59b9f}"
             },
             {
-              "$type": "Document",
-              "DocumentIndex": 5,
-              "Title": "OrderItem.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderItem.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderItem.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderItem.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderItem.cs",
-              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBQAAAAcAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T22:38:32.359Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 4,
-              "Title": "OrderStatus.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderStatus.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderStatus.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderStatus.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderStatus.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T21:08:14.231Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 2,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Order.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Order.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Order.cs",
-              "ViewState": "AgIAABwAAAAAAAAAAAAiwBkAAAAaAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:25:45.131Z",
-              "EditorCaption": ""
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{1fc202d4-d401-403c-9834-5b218574bb67}"
             },
             {
               "$type": "Document",
               "DocumentIndex": 1,
-              "Title": "Program.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Program.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Program.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Program.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Program.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACQAAAAKAAAAAAAAAA==",
+              "Title": "Statistics.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAowB8AAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:23:20.177Z",
-              "EditorCaption": ""
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 3,
-              "Title": "DatabaseService.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Services\\DatabaseService.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Services\\DatabaseService.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Services\\DatabaseService.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Services\\DatabaseService.cs",
-              "ViewState": "AgIAAAQAAAAAAAAAAAAkwHIAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:26:47.251Z",
+              "WhenOpened": "2025-12-16T18:53:08.106Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 0,
-              "Title": "AppDbContext.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Data\\AppDbContext.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Data\\AppDbContext.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Data\\AppDbContext.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Data\\AppDbContext.cs",
-              "ViewState": "AgIAABQAAAAAAAAAAAA1wBIAAAAqAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T17:29:20.421Z",
+              "Title": "Statistics.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Reports\\Statistics.cshtml",
+              "ViewState": "AgIAAAgAAAAAAAAAAAAowDYAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-16T18:52:56.687Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 6,
-              "Title": "OrderDetailsViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T21:10:15.499Z",
+              "DocumentIndex": 8,
+              "Title": "Privacy.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Privacy.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Privacy.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Privacy.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Privacy.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T22:27:55.545Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Index.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAwAAABfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T21:27:37.306Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 7,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAA7wDsAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:35:14.423Z",
+              "Title": "Error.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Error.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Error.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Error.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Error.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T19:59:29.049Z",
               "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 14,
-              "Title": "Create.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
-              "ViewState": "AgIAABkAAAAAAAAAAAAowDUAAAAAAAAAAAAAAA==",
+              "DocumentIndex": 6,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-01T17:37:43.565Z"
+              "WhenOpened": "2025-12-12T19:59:20.465Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 8,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
-              "ViewState": "AgIAACcAAAAAAAAAAAAowEMAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T17:24:35.314Z"
+              "DocumentIndex": 5,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-12T19:59:19.434Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 10,
-              "Title": "Details.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowD8AAAAAAAAAAAAAAA==",
+              "DocumentIndex": 3,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\appsettings.json",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\appsettings.json",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\appsettings.json",
+              "RelativeToolTip": "..\\DeliveryWebApp\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-10T17:12:34.36Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "_Layout.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAABUAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-12T23:00:22.425Z"
+              "WhenOpened": "2025-11-18T21:56:59.046Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 9,
-              "Title": "Details.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
-              "ViewState": "AgIAABYAAAAAAAAAAAA7wDIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T23:00:26.778Z"
+              "Title": "_Layout.cshtml.css",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-12-15T22:35:58.063Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 11,
-              "Title": "Delete.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAowCoAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T20:10:45.96Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 12,
-              "Title": "Delete.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-13T20:10:43.116Z"
+              "DocumentIndex": 10,
+              "Title": "site.css",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\wwwroot\\css\\site.css",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\wwwroot\\css\\site.css",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\wwwroot\\css\\site.css",
+              "RelativeToolTip": "..\\DeliveryWebApp\\wwwroot\\css\\site.css",
+              "ViewState": "AgIAAGYAAAAAAAAAAAAAwHEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
+              "WhenOpened": "2025-11-18T21:39:57.68Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -457,9 +434,10 @@
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml.cs",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml.cs",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml.cs",
-              "ViewState": "AgIAADEAAAAAAAAAAAAowE0AAAAAAAAAAAAAAA==",
+              "ViewState": "AgIAAE8AAAAAAAAAAAAowGsAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:37:47.28Z"
+              "WhenOpened": "2025-12-01T17:37:47.28Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
@@ -469,261 +447,333 @@
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml",
-              "ViewState": "AgIAACwAAAAAAAAAAAAowEgAAAAGAAAAAAAAAA==",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACwAAABYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-01T17:35:19.654Z"
+              "WhenOpened": "2025-12-01T17:35:19.654Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 16,
-              "Title": "Edit.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
-              "ViewState": "AgIAAFYAAAAAAAAAAAAowHIAAAAGAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-13T17:24:17.759Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 17,
-              "Title": "Payment.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Payment.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Payment.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Payment.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Payment.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T22:40:07.37Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 18,
-              "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
-              "ViewState": "AgIAACUAAAAAAAAAAAAowD4AAAAtAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T21:14:11.356Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 19,
+              "DocumentIndex": 11,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml",
-              "ViewState": "AgIAACUAAAAAAAAAAAAowEEAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEEAAAABAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-13T21:14:07.867Z"
+              "WhenOpened": "2025-12-13T21:14:07.867Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Payments\\Create.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAE0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T21:14:11.356Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "Delete.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T20:10:43.116Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Delete.cshtml.cs",
+              "ViewState": "AgIAABoAAAAAAAAAAAAgwBYAAAAUAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T20:10:45.96Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Program.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Program.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Program.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADIAAAAKAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:23:20.177Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Create.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAACgAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-01T17:37:43.565Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 20,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
-              "ViewState": "AgIAAC8AAAAAAAAAAAAowEsAAAAGAAAAAAAAAA==",
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml.cs",
+              "ViewState": "AgIAAFQAAAAAAAAAAAAowGgAAABNAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:24:35.314Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAswA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:35:14.423Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "Details.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml.cs",
+              "ViewState": "AgIAACEAAAAAAAAAAAAIwDIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T23:00:26.778Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Details.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Details.cshtml",
+              "ViewState": "AgIAABsAAAAAAAAAAAAowEMAAAAMAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-13T18:16:42.599Z"
+              "WhenOpened": "2025-12-12T23:00:22.425Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Orders\\Edit.cshtml",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAAAEgAAABwAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T17:24:17.759Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 24,
               "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAQAAAAkAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T21:58:19.496Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 26,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
-              "ViewState": "AgIAACoAAAAAAAAAAAAowDQAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T21:29:51.832Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 21,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBkAAAAMAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T22:55:46.805Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 23,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T22:57:56.674Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 27,
-              "Title": "Edit.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADcAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:29:43.554Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 28,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAB4AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:33:51.148Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 22,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Customer.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Customer.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Customer.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Customer.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBIAAAAZAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-01T17:25:20.735Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 25,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACIAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:29:55.571Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 30,
-              "Title": "_Layout.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAABcAAAAdAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T21:56:59.046Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 33,
-              "Title": "Edit.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml.cs",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml.cs",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml.cs",
-              "ViewState": "AgIAABsAAAAAAAAAAAAowDcAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBgAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T18:41:06.884Z"
+              "WhenOpened": "2025-12-13T18:41:06.884Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 34,
+              "DocumentIndex": 25,
               "Title": "Delete.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml.cs",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml.cs",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml.cs",
-              "ViewState": "AgIAAA4AAAAAAAAAAAAowCoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA1wBYAAAAYAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T18:41:44.054Z"
+              "WhenOpened": "2025-12-13T18:41:44.054Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 29,
-              "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
-              "ViewState": "AgIAACAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 26,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wBgAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T18:40:37.381Z"
+              "WhenOpened": "2025-11-18T21:29:43.554Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 31,
-              "Title": "_Layout.cshtml.css",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Shared\\_Layout.cshtml.css",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-12-15T22:35:58.063Z"
+              "DocumentIndex": 27,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:29:55.571Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 35,
+              "DocumentIndex": 28,
               "Title": "Delete.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml.cs",
               "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml.cs",
               "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAACoAAAABAAAAAAAAAA==",
+              "ViewState": "AgIAAAgAAAAAAAAAAAA1wBYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:29:30.977Z"
+              "WhenOpened": "2025-11-18T21:29:30.977Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAYwBAAAAAPAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:33:51.148Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Delete.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
+              "ViewState": "AgIAAAQAAAAAAAAAAAAYwBoAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T19:55:07.23Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAYwBQAAAAXAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T21:58:19.496Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
               "DocumentIndex": 32,
-              "Title": "Index.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Title": "ProductSalesViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAWAAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-13T19:29:57.516Z"
+              "WhenOpened": "2025-12-15T21:10:33.184Z",
+              "EditorCaption": ""
             },
             {
               "$type": "Document",
-              "DocumentIndex": 36,
-              "Title": "Create.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "DocumentIndex": 33,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "DatabaseService.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\DatabaseService.cs",
+              "RelativeToolTip": "DatabaseService.cs",
+              "ViewState": "AgIAAGwAAAAAAAAAAAAYwHoAAAA6AAAAAAAAAA==",
               "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-18T21:29:13.242Z"
+              "WhenOpened": "2025-11-10T14:42:06.053Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 34,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "Models\\Order.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Order.cs",
+              "RelativeToolTip": "Models\\Order.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAgAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:41:47.241Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 35,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Customer.cs",
+              "RelativeToolTip": "Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAuwAMAAAASAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-10T14:39:24.204Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 41,
+              "Title": "OrderStatus.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderStatus.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderStatus.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderStatus.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderStatus.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAoAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:08:14.231Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 40,
+              "Title": "Order.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Order.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Order.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Order.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Order.cs",
+              "ViewState": "AgIAABwAAAAAAAAAAAAiwBkAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:25:45.131Z"
             },
             {
               "$type": "Document",
@@ -739,7 +789,164 @@
             },
             {
               "$type": "Document",
+              "DocumentIndex": 39,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Create.cshtml.cs",
+              "ViewState": "AgIAAAIAAAAAAAAAAAAkwCYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:29:13.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 36,
+              "Title": "AppDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Data\\AppDbContext.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Data\\AppDbContext.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Data\\AppDbContext.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Data\\AppDbContext.cs",
+              "ViewState": "AgIAABgAAAAAAAAAAAA4wC8AAAA8AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T17:29:20.421Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
               "DocumentIndex": 38,
+              "Title": "DatabaseService.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Services\\DatabaseService.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Services\\DatabaseService.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Services\\DatabaseService.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Services\\DatabaseService.cs",
+              "ViewState": "AgIAAFsAAAAAAAAAAAAqwHIAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-18T21:26:47.251Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 42,
+              "Title": "OrderItem.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderItem.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderItem.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderItem.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderItem.cs",
+              "ViewState": "AgIAAAEAAAAAAAAAAAAuwBQAAAAcAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T22:38:32.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 43,
+              "Title": "OrderDetailsViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\OrderDetailsViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA0AAABBAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T21:10:15.499Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 44,
+              "Title": "Payment.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Payment.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Payment.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Payment.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Payment.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-12T22:40:07.37Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 45,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml",
+              "ViewState": "AgIAAC8AAAAAAAAAAAAowEsAAAAGAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-12-13T18:16:42.599Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 49,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Products\\Index.cshtml",
+              "ViewState": "AgIAACoAAAAAAAAAAAAowDQAAAAdAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-18T21:29:51.832Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 46,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\37aca30b1780bbc5427ea1ed82cd1aaeef922461214149eca3a3a399191f111b\\DeliveryWebApp\\Pages\\Orders\\Index.cshtml.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAwBkAAAAMAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T22:55:46.805Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 48,
+              "Title": "Edit.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "RelativeToolTip": "..\\..\\..\\..\\AppData\\Local\\SourceServer\\ce69809a46281451b2713d9d4420ef1e395ba57c57896698b8652a9ea07d90c8\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml.cs",
+              "ViewState": "AgIAAAwAAAAAAAAAAAAAACIAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-15T22:57:56.674Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 47,
+              "Title": "Customer.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Customer.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Customer.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Customer.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\Customer.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAwBIAAAAZAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-01T17:25:20.735Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 50,
+              "Title": "Create.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml.cs",
+              "ViewState": "AgIAACAAAAAAAAAAAAAAACYAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T18:40:37.381Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 51,
+              "Title": "Index.cshtml.cs",
+              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
+              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
+              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
+              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAADUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-12-13T19:29:57.516Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 52,
               "Title": "Delete.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Delete.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Delete.cshtml.cs",
@@ -751,7 +958,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 39,
+              "DocumentIndex": 53,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Index.cshtml.cs",
@@ -763,7 +970,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 40,
+              "DocumentIndex": 54,
               "Title": "Edit.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Edit.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Edit.cshtml.cs",
@@ -775,7 +982,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 41,
+              "DocumentIndex": 55,
               "Title": "Create.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Create.cshtml.cs",
@@ -787,7 +994,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 42,
+              "DocumentIndex": 56,
               "Title": "Index.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Index.cshtml.cs",
@@ -799,7 +1006,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 43,
+              "DocumentIndex": 57,
               "Title": "Delivery.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Delivery.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Delivery.cs",
@@ -811,7 +1018,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 44,
+              "DocumentIndex": 58,
               "Title": "Edit.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Edit.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Edit.cshtml.cs",
@@ -823,7 +1030,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 45,
+              "DocumentIndex": 59,
               "Title": "Delete.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Delete.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Delete.cshtml.cs",
@@ -835,7 +1042,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 46,
+              "DocumentIndex": 60,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Create.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Create.cshtml",
@@ -847,7 +1054,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 47,
+              "DocumentIndex": 61,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Delete.cshtml",
@@ -859,7 +1066,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 50,
+              "DocumentIndex": 63,
               "Title": "Create.cshtml.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Create.cshtml.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Create.cshtml.cs",
@@ -871,7 +1078,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 48,
+              "DocumentIndex": 62,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Index.cshtml",
@@ -883,19 +1090,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 49,
-              "Title": "Delete.cshtml.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml.cs",
-              "ViewState": "AgIAAB8AAAAAAAAAAAAkwC8AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-12T19:55:07.23Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 51,
+              "DocumentIndex": 64,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Create.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Create.cshtml",
@@ -907,19 +1102,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 52,
-              "Title": "ProductSalesViewModel.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Models\\ProductSalesViewModel.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-12-15T21:10:33.184Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 53,
+              "DocumentIndex": 65,
               "Title": "Warehouse.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Warehouse.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Warehouse.cs",
@@ -931,7 +1114,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 54,
+              "DocumentIndex": 66,
               "Title": "Product.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Product.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Product.cs",
@@ -943,7 +1126,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 55,
+              "DocumentIndex": 67,
               "Title": "Courier.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Models\\Courier.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Models\\Courier.cs",
@@ -955,7 +1138,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 56,
+              "DocumentIndex": 68,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Index.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Index.cshtml",
@@ -967,7 +1150,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 57,
+              "DocumentIndex": 69,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Delete.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Delete.cshtml",
@@ -979,7 +1162,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 58,
+              "DocumentIndex": 70,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Payments\\Edit.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Payments\\Edit.cshtml",
@@ -991,7 +1174,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 59,
+              "DocumentIndex": 71,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Products\\Edit.cshtml",
@@ -1003,7 +1186,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 60,
+              "DocumentIndex": 72,
               "Title": "Create.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Create.cshtml",
@@ -1015,7 +1198,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 61,
+              "DocumentIndex": 73,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Delete.cshtml",
@@ -1027,7 +1210,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 62,
+              "DocumentIndex": 74,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Edit.cshtml",
@@ -1039,7 +1222,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 63,
+              "DocumentIndex": 75,
               "Title": "Index.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Warehouses\\Index.cshtml",
@@ -1051,7 +1234,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 64,
+              "DocumentIndex": 76,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Delete.cshtml",
@@ -1063,7 +1246,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 65,
+              "DocumentIndex": 77,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Customers\\Edit.cshtml",
@@ -1075,7 +1258,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 66,
+              "DocumentIndex": 78,
               "Title": "Delete.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Delete.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Delete.cshtml",
@@ -1087,7 +1270,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 67,
+              "DocumentIndex": 79,
               "Title": "Edit.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Deliveries\\Edit.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Deliveries\\Edit.cshtml",
@@ -1099,7 +1282,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 83,
+              "DocumentIndex": 85,
               "Title": "20251213175921_InitialCreate.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Migrations\\20251213175921_InitialCreate.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Migrations\\20251213175921_InitialCreate.cs",
@@ -1111,7 +1294,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 71,
+              "DocumentIndex": 80,
               "Title": "20251213175051_AddWarehousesTable.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Migrations\\20251213175051_AddWarehousesTable.cs",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Migrations\\20251213175051_AddWarehousesTable.cs",
@@ -1123,43 +1306,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 70,
-              "Title": "Privacy.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Privacy.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Privacy.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Privacy.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Privacy.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T22:27:55.545Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 68,
-              "Title": "Index.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Index.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Index.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Index.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Index.cshtml",
-              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAwAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-11-18T21:27:37.306Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 69,
-              "Title": "Error.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Error.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Error.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Error.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\Error.cshtml",
-              "ViewState": "AgIAAAwAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-12T19:59:29.049Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 72,
+              "DocumentIndex": 81,
               "Title": "DeliveryApp.csproj",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\DeliveryApp.csproj",
               "RelativeDocumentMoniker": "DeliveryApp.csproj",
@@ -1171,7 +1318,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 73,
+              "DocumentIndex": 82,
               "Title": "DeliveryWebApp.csproj",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\DeliveryWebApp.csproj",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\DeliveryWebApp.csproj",
@@ -1183,55 +1330,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 74,
-              "Title": "appsettings.json",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\appsettings.json",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\appsettings.json",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\appsettings.json",
-              "RelativeToolTip": "..\\DeliveryWebApp\\appsettings.json",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
-              "WhenOpened": "2025-11-10T17:12:34.36Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 75,
-              "Title": "site.css",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\wwwroot\\css\\site.css",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\wwwroot\\css\\site.css",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\wwwroot\\css\\site.css",
-              "RelativeToolTip": "..\\DeliveryWebApp\\wwwroot\\css\\site.css",
-              "ViewState": "AgIAAHAAAAAAAAAAAAAcwH0AAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003000|",
-              "WhenOpened": "2025-11-18T21:39:57.68Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 77,
-              "Title": "_ViewImports.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\_ViewImports.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-12T19:59:19.434Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 76,
-              "Title": "_ViewStart.cshtml",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
-              "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
-              "RelativeToolTip": "..\\DeliveryWebApp\\Pages\\_ViewStart.cshtml",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
-              "WhenOpened": "2025-12-12T19:59:20.465Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 78,
+              "DocumentIndex": 83,
               "Title": "_ValidationScriptsPartial.cshtml",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
               "RelativeDocumentMoniker": "..\\DeliveryWebApp\\Pages\\Shared\\_ValidationScriptsPartial.cshtml",
@@ -1243,43 +1342,7 @@
             },
             {
               "$type": "Document",
-              "DocumentIndex": 79,
-              "Title": "Customer.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Customer.cs",
-              "RelativeDocumentMoniker": "Models\\Customer.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Customer.cs",
-              "RelativeToolTip": "Models\\Customer.cs",
-              "ViewState": "AgIAAAIAAAAAAAAAAAAxwAkAAABfAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T14:39:24.204Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 80,
-              "Title": "DatabaseService.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\DatabaseService.cs",
-              "RelativeDocumentMoniker": "DatabaseService.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\DatabaseService.cs",
-              "RelativeToolTip": "DatabaseService.cs",
-              "ViewState": "AgIAAJgAAAAAAAAAAAAiwKcAAAAQAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T14:42:06.053Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 82,
-              "Title": "Order.cs",
-              "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Order.cs",
-              "RelativeDocumentMoniker": "Models\\Order.cs",
-              "ToolTip": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Models\\Order.cs",
-              "RelativeToolTip": "Models\\Order.cs",
-              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA4AAAABAAAAAAAAAA==",
-              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
-              "WhenOpened": "2025-11-10T14:41:47.241Z"
-            },
-            {
-              "$type": "Document",
-              "DocumentIndex": 81,
+              "DocumentIndex": 84,
               "Title": "Program.cs",
               "DocumentMoniker": "C:\\Users\\\u043F\u043A\\Desktop\\5term\\pgadmin\\DeliveryApp\\Program.cs",
               "RelativeDocumentMoniker": "Program.cs",

@@ -68,9 +68,9 @@
                             {
                                 <tr>
                                     <td class="ps-4">@item.Product.Name</td>
-                                    <td>@item.Product.Price.ToString("N0") грн</td>
+                                    <td>@item.Product.Price.ToString("N0") ₴</td>
                                     <td>@item.Quantity</td>
-                                    <td class="fw-bold">@((item.Quantity * item.Product.Price).ToString("N0")) грн</td>
+                                    <td class="fw-bold">@((item.Quantity * item.Product.Price).ToString("N0")) ₴</td>
                                     <td class="text-end pe-4">
                                         <form method="post" asp-page-handler="DeleteOrderItem" asp-route-itemId="@item.Id" style="display:inline;">
                                             <button type="submit" class="btn btn-sm btn-outline-danger" style="border-radius: 10px;">Remove</button>

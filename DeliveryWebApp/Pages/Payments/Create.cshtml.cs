@@ -3,9 +3,7 @@ using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
 using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
-using System;
-using System.Linq;
-using System.Threading.Tasks;
+using Microsoft.EntityFrameworkCore;
 
 namespace DeliveryWebApp.Pages.Payments
 {
@@ -18,44 +16,58 @@ namespace DeliveryWebApp.Pages.Payments
             _context = context;
         }
 
-        public IActionResult OnGet()
-        {
-            var orderList = _context.Orders.Select(o => new
-            {
-                Id = o.Id,
-                DisplayText = $"Order #{o.Id} (Customer ID: {o.CustomerId})"
-            });
-            ViewData["OrderId"] = new SelectList(orderList, "Id", "DisplayText");
-            return Page();
-        }
-
         [BindProperty]
         public Payment Payment { get; set; } = default!;
 
+        public async Task<IActionResult> OnGetAsync()
+        {
+            Payment = new Payment
+            {
+                PaymentDate = DateTime.Now,
+                Status = "Pending",
+                Method = "Cash"
+            };
+
+            var ordersWithPayments = await _context.Payments.Select(p => p.OrderId).ToListAsync();
+
+            ViewData["OrderId"] = new SelectList(_context.Orders
+                .Where(o => !ordersWithPayments.Contains(o.Id))
+                .OrderByDescending(o => o.Id)
+                .Select(o => new { o.Id, Description = $"Order #{o.Id} - {o.Customer.Name}" }),
+                "Id", "Description");
+
+            return Page();
+        }
+
         public async Task<IActionResult> OnPostAsync()
         {
-            if (!_context.Orders.Any(o => o.Id == Payment.OrderId))
+            bool paymentExists = await _context.Payments.AnyAsync(p => p.OrderId == Payment.OrderId);
+            if (paymentExists)
             {
-                ModelState.AddModelError("Payment.OrderId", "Error: Order with this ID does not exist!");
-            }
+                ModelState.AddModelError("", "Payment for this order already exists.");
 
-            if (Payment.Amount <= 0)
-            {
-                ModelState.AddModelError("Payment.Amount", "Amount must be greater than 0");
-            }
+                var ordersWithPayments = await _context.Payments.Select(p => p.OrderId).ToListAsync();
+                ViewData["OrderId"] = new SelectList(_context.Orders
+                    .Where(o => !ordersWithPayments.Contains(o.Id))
+                    .OrderByDescending(o => o.Id)
+                    .Select(o => new { o.Id, Description = $"Order #{o.Id} - {o.Customer.Name}" }),
+                    "Id", "Description");
 
-            if (!ModelState.IsValid)
-            {
-                var orderList = _context.Orders.Select(o => new
-                {
-                    Id = o.Id,
-                    DisplayText = $"Order #{o.Id} (Customer ID: {o.CustomerId})"
-                });
-                ViewData["OrderId"] = new SelectList(orderList, "Id", "DisplayText");
                 return Page();
             }
 
-            Payment.PaymentDate = DateTime.SpecifyKind(Payment.PaymentDate, DateTimeKind.Utc);
+            ModelState.Remove("Payment.Order");
+
+            if (!ModelState.IsValid)
+            {
+                var ordersWithPayments = await _context.Payments.Select(p => p.OrderId).ToListAsync();
+                ViewData["OrderId"] = new SelectList(_context.Orders
+                    .Where(o => !ordersWithPayments.Contains(o.Id))
+                    .OrderByDescending(o => o.Id)
+                    .Select(o => new { o.Id, Description = $"Order #{o.Id} - {o.Customer.Name}" }),
+                    "Id", "Description");
+                return Page();
+            }
 
             _context.Payments.Add(Payment);
             await _context.SaveChangesAsync();

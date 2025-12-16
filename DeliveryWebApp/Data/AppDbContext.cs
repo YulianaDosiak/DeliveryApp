@@ -11,12 +11,6 @@ namespace DeliveryWebApp.Data
             AppContext.SetSwitch("Npgsql.EnableLegacyTimestampBehavior", true);
         }
 
-
-
-
-
-
-
         public DbSet<Customer> Customers { get; set; }
         public DbSet<Courier> Couriers { get; set; }
         public DbSet<Product> Products { get; set; }
@@ -30,11 +24,13 @@ namespace DeliveryWebApp.Data
 
         protected override void OnModelCreating(ModelBuilder modelBuilder)
         {
+            modelBuilder.HasPostgresEnum<OrderStatus>();
+
             base.OnModelCreating(modelBuilder);
+
             modelBuilder.Entity<Order>()
                 .Property(o => o.Status)
-                .HasConversion<string>() 
-                .HasColumnType("text");
+                .HasColumnType("order_status");
 
             modelBuilder.Entity<OrderDetailsViewModel>(eb =>
             {

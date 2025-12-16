@@ -50,6 +50,47 @@ namespace DeliveryWebApp.Pages.Orders
             await _context.SaveChangesAsync();
             return RedirectToPage("Index");
         }
+        public async Task<IActionResult> OnPostAddOrderItemAsync(int orderId, int productId, int quantity)
+        {
+            var order = await _context.Orders
+                .Include(o => o.OrderItems)
+                .FirstOrDefaultAsync(o => o.Id == orderId);
+
+            if (order == null) return NotFound();
+
+            if (quantity < 1) return RedirectToPage(new { id = orderId });
+
+            var existingItem = order.OrderItems.FirstOrDefault(i => i.ProductId == productId);
+            if (existingItem != null)
+            {
+                existingItem.Quantity += quantity;
+            }
+            else
+            {
+                order.OrderItems.Add(new OrderItem
+                {
+                    OrderId = orderId,
+                    ProductId = productId,
+                    Quantity = quantity
+                });
+            }
+
+            await _context.SaveChangesAsync();
+            return RedirectToPage(new { id = orderId });
+        }
+
+        public async Task<IActionResult> OnPostDeleteOrderItemAsync(int itemId)
+        {
+            var item = await _context.OrderItems.FindAsync(itemId);
+            if (item != null)
+            {
+                int orderId = item.OrderId;
+                _context.OrderItems.Remove(item);
+                await _context.SaveChangesAsync();
+                return RedirectToPage(new { id = orderId });
+            }
+            return RedirectToPage("Index");
+        }
 
         private async Task LoadDropdowns()
         {

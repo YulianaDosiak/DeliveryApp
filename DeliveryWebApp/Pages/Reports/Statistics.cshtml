@@ -1,0 +1,55 @@
+﻿@page
+@model DeliveryWebApp.Pages.Reports.StatisticsModel
+@{
+    ViewData["Title"] = "Analytics";
+}
+
+<h2 class="text-center mb-4" style="color: #ff1493;">Analytics & Reports</h2>
+
+<div class="row">
+    <div class="col-md-6">
+        <div class="card shadow-sm mb-4" style="border: 2px solid #ffc0cb; border-radius: 20px;">
+            <div class="card-header fw-bold text-white" style="background-color: #ff69b4; border-top-left-radius: 18px; border-top-right-radius: 18px;">
+                Top Products (Revenue)
+            </div>
+            <div class="card-body">
+                <table class="table table-sm">
+                    <thead>
+                        <tr>
+                            <th>Product</th>
+                            <th>Sold</th>
+                            <th>Revenue</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        @foreach (var item in Model.TopProducts)
+                        {
+                            <tr>
+                                <td>@item.ProductName</td>
+                                <td>@item.TotalQuantitySold</td>
+                                <td>@item.TotalRevenue.ToString("N2") ₴</td>
+                            </tr>
+                        }
+                    </tbody>
+                </table>
+            </div>
+        </div>
+    </div>
+
+    <div class="col-md-6">
+        <div class="card shadow-sm mb-4" style="border: 2px solid #ffb6c1; border-radius: 20px;">
+            <div class="card-header fw-bold" style="background-color: #ffc0cb; color: #8b0000; border-top-left-radius: 18px; border-top-right-radius: 18px;">
+                Recent View Activity
+            </div>
+            <div class="card-body">
+                <p>Showing data from SQL View: <strong>view_order_details</strong></p>
+                <ul>
+                    @foreach (var item in Model.RecentOrders.Take(5))
+                    {
+                        <li>Order #@item.OrderId - @item.TotalAmount.ToString("N2") ₴</li>
+                    }
+                </ul>
+            </div>
+        </div>
+    </div>
+</div>
