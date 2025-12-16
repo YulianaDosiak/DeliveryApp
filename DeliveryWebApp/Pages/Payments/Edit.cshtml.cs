@@ -34,12 +34,14 @@ namespace DeliveryWebApp.Pages.Payments
 
         public async Task<IActionResult> OnPostAsync()
         {
-            if (!_context.Orders.Any(o => o.Id == Payment.OrderId))
+            if (!ModelState.IsValid) return Page();
+
+            bool orderExists = await _context.Orders.AnyAsync(o => o.Id == Payment.OrderId);
+            if (!orderExists)
             {
                 ModelState.AddModelError("Payment.OrderId", "Order ID not found!");
+                return Page();
             }
-
-            if (!ModelState.IsValid) return Page();
 
             Payment.PaymentDate = DateTime.SpecifyKind(Payment.PaymentDate, DateTimeKind.Utc);
 
@@ -51,7 +53,7 @@ namespace DeliveryWebApp.Pages.Payments
             }
             catch (DbUpdateConcurrencyException)
             {
-                if (!_context.Payments.Any(e => e.Id == Payment.Id)) return NotFound();
+                if (!await _context.Payments.AnyAsync(e => e.Id == Payment.Id)) return NotFound();
                 else throw;
             }
 

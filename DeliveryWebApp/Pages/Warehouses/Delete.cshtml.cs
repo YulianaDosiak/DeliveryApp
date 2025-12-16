@@ -1,23 +1,31 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.RazorPages;
+﻿using DeliveryWebApp.Models;
 using DeliveryWebApp.Data;
-using DeliveryWebApp.Models;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Warehouses
 {
     public class DeleteModel : PageModel
     {
         private readonly AppDbContext _context;
-        public DeleteModel(AppDbContext context) => _context = context;
+
+        public DeleteModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
         [BindProperty]
-        public Warehouse Warehouse { get; set; } = default!;
+        public Warehouse Warehouse { get; set; } = new();
 
         public async Task<IActionResult> OnGetAsync(int id)
         {
-            var warehouse = await _context.Warehouses.FindAsync(id);
-            if (warehouse == null) return NotFound();
-            Warehouse = warehouse;
+            Warehouse = await _context.Warehouses.FindAsync(id);
+
+            if (Warehouse == null)
+            {
+                return NotFound();
+            }
             return Page();
         }
 

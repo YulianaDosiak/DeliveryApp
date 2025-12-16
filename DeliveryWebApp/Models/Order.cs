@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Collections.Generic;
 using System.ComponentModel.DataAnnotations;
 using System.ComponentModel.DataAnnotations.Schema;
 
@@ -13,21 +14,24 @@ namespace DeliveryWebApp.Models
 
         [Column("customer_id")]
         public int CustomerId { get; set; }
+        public Customer? Customer { get; set; }
 
         [Column("courier_id")]
         public int? CourierId { get; set; }
+        public Courier? Courier { get; set; }
 
         [Column("order_date")]
         public DateTime OrderDate { get; set; }
 
         [Column("status")]
-        public string Status { get; set; } = "Pending";
+        public OrderStatus Status { get; set; } = OrderStatus.Pending;
+        public List<OrderItem> OrderItems { get; set; } = new();
 
         [NotMapped]
-        public string CustomerName { get; set; } = string.Empty;
+        public string CustomerName => Customer?.Name ?? "Unknown";
 
         [NotMapped]
-        public string CourierName { get; set; } = string.Empty;
+        public string CourierName => Courier?.Name ?? "Not Assigned";
 
         [NotMapped]
         public decimal TotalAmount { get; set; }

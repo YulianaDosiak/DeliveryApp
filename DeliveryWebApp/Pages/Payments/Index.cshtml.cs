@@ -1,25 +1,47 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
+using Microsoft.EntityFrameworkCore;
+using System.Collections.Generic;
+using System.Threading.Tasks;
+using System.Linq;
+using System;
 
 namespace DeliveryWebApp.Pages.Payments
 {
     public class IndexModel : PageModel
     {
-        private readonly DatabaseService _db;
-        public List<Payment> Payments { get; set; } = new();
+        private readonly AppDbContext _context;
 
-        public IndexModel(DatabaseService db) => _db = db;
-
-        public void OnGet()
+        public IndexModel(AppDbContext context)
         {
-            Payments = _db.GetAllPayments();
+            _context = context;
         }
 
-        public IActionResult OnPostPay(int orderId)
+        public IList<Payment> Payments { get; set; } = new List<Payment>();
+
+        public async Task OnGetAsync()
         {
-            _db.PayOrder(orderId, "Card");
+            Payments = await _context.Payments
+                .Include(p => p.Order)
+                .OrderByDescending(p => p.PaymentDate)
+                .ToListAsync();
+        }
+
+        public async Task<IActionResult> OnPostPayAsync(int orderId)
+        {
+            var payment = await _context.Payments.FirstOrDefaultAsync(p => p.OrderId == orderId);
+
+            if (payment != null)
+            {
+                payment.Status = "Paid";
+                payment.Method = "Card";
+                payment.PaymentDate = DateTime.UtcNow;
+
+                await _context.SaveChangesAsync();
+            }
+
             return RedirectToPage();
         }
     }

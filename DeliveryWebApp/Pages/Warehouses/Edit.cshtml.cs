@@ -1,10 +1,10 @@
-﻿using Microsoft.AspNetCore.Mvc;
+﻿using DeliveryWebApp.Models;
+using DeliveryWebApp.Data;
+using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.EntityFrameworkCore;
-using DeliveryWebApp.Data;
-using DeliveryWebApp.Models;
-using System.Linq;
 using System.Threading.Tasks;
+using System.Linq;
 
 namespace DeliveryWebApp.Pages.Warehouses
 {
@@ -18,26 +18,21 @@ namespace DeliveryWebApp.Pages.Warehouses
         }
 
         [BindProperty]
-        public Warehouse Warehouse { get; set; } = default!;
+        public Warehouse Warehouse { get; set; } = new();
 
-        public async Task<IActionResult> OnGetAsync(int? id)
+        public async Task<IActionResult> OnGetAsync(int id)
         {
-            if (id == null) return NotFound();
+            Warehouse = await _context.Warehouses.FindAsync(id);
 
-            var warehouse = await _context.Warehouses.FirstOrDefaultAsync(m => m.Id == id);
-            if (warehouse == null) return NotFound();
-
-            Warehouse = warehouse;
+            if (Warehouse == null)
+            {
+                return NotFound();
+            }
             return Page();
         }
 
         public async Task<IActionResult> OnPostAsync()
         {
-            if (_context.Warehouses.Any(w => w.Name == Warehouse.Name && w.Id != Warehouse.Id))
-            {
-                ModelState.AddModelError("Warehouse.Name", "A warehouse with that name already exists!");
-            }
-
             if (!ModelState.IsValid)
             {
                 return Page();

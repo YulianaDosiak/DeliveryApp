@@ -1,22 +1,30 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
+using Microsoft.EntityFrameworkCore;
+using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Payments
 {
     public class DeleteModel : PageModel
     {
-        private readonly DatabaseService _db;
+        private readonly AppDbContext _context;
 
-        public DeleteModel(DatabaseService db) => _db = db;
+        public DeleteModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
         [BindProperty]
         public Payment Payment { get; set; } = default!;
 
-        public IActionResult OnGet(int id)
+        public async Task<IActionResult> OnGetAsync(int id)
         {
-            var payment = _db.GetPaymentById(id);
+            var payment = await _context.Payments
+                .Include(p => p.Order) 
+                .FirstOrDefaultAsync(p => p.Id == id);
+
             if (payment == null)
             {
                 return NotFound();
@@ -25,9 +33,15 @@ namespace DeliveryWebApp.Pages.Payments
             return Page();
         }
 
-        public IActionResult OnPost(int id)
+        public async Task<IActionResult> OnPostAsync(int id)
         {
-            _db.DeletePayment(id);
+            var payment = await _context.Payments.FindAsync(id);
+
+            if (payment != null)
+            {
+                _context.Payments.Remove(payment);
+                await _context.SaveChangesAsync();
+            }
             return RedirectToPage("./Index");
         }
     }

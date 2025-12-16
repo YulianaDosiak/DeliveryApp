@@ -4,7 +4,6 @@ using Microsoft.AspNetCore.Mvc.Rendering;
 using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
 using System;
-using System.Linq;
 using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Deliveries

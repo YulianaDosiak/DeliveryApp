@@ -1,47 +1,50 @@
-﻿using Microsoft.AspNetCore.Mvc;
-using Microsoft.AspNetCore.Mvc.RazorPages;
-using Microsoft.AspNetCore.Mvc.Rendering;
-using DeliveryWebApp.Services;
+﻿using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
-using System.Collections.Generic;
-using System.Linq;
+using Microsoft.AspNetCore.Mvc;
+using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.EntityFrameworkCore;
 
 namespace DeliveryWebApp.Pages.Orders
 {
     public class DetailsModel : PageModel
     {
-        private readonly DatabaseService _db;
-        public DetailsModel(DatabaseService db) => _db = db;
+        private readonly AppDbContext _context;
 
-        public Order Order { get; set; }
-        public List<OrderDetailInfo> OrderItems { get; set; }
-
-        // Для додавання нового товару
-        [BindProperty] public int NewProductId { get; set; }
-        [BindProperty] public int NewQuantity { get; set; } = 1;
-        public List<SelectListItem> ProductList { get; set; }
-
-        public IActionResult OnGet(int id)
+        public DetailsModel(AppDbContext context)
         {
-            Order = _db.GetOrderById(id);
-            if (Order == null) return NotFound();
-
-            OrderItems = _db.GetOrderItems(id);
-
-            ProductList = _db.GetAllProducts()
-                .Select(p => new SelectListItem { Value = p.Id.ToString(), Text = $"{p.Name} ({p.Price:C})" })
-                .ToList();
-
-            return Page();
+            _context = context;
         }
 
-        public IActionResult OnPostAddProduct(int id)
+        public OrderDetailsViewModel OrderInfo { get; set; } = null!;
+        public List<ItemDto> OrderItems { get; set; } = new();
+
+        public class ItemDto
         {
-            if (NewProductId > 0 && NewQuantity > 0)
-            {
-                _db.AddOrderItem(id, NewProductId, NewQuantity);
-            }
-            return RedirectToPage(new { id = id });
+            public string ProductName { get; set; } = "";
+            public int Quantity { get; set; }
+            public decimal UnitPrice { get; set; }
+            public decimal TotalPrice => Quantity * UnitPrice;
+        }
+
+        public async Task<IActionResult> OnGetAsync(int id)
+        {
+            OrderInfo = await _context.OrderDetailsReport
+                .FirstOrDefaultAsync(o => o.OrderId == id);
+
+            if (OrderInfo == null) return NotFound();
+
+            OrderItems = await _context.OrderItems
+                .Include(i => i.Product)
+                .Where(i => i.OrderId == id)
+                .Select(i => new ItemDto
+                {
+                    ProductName = i.Product.Name,
+                    Quantity = i.Quantity,
+                    UnitPrice = i.Product.Price
+                })
+                .ToListAsync();
+
+            return Page();
         }
     }
 }

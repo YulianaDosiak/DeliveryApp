@@ -10,9 +10,11 @@ namespace DeliveryWebApp.Models
         [Column("id")]
         public int Id { get; set; }
 
+        [Required]
         [Column("name")]
         public string Name { get; set; } = string.Empty;
 
+        [Required]
         [Column("phone")]
         public string Phone { get; set; } = string.Empty;
 

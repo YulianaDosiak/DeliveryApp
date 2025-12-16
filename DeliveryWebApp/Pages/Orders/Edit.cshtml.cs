@@ -1,49 +1,67 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using Microsoft.AspNetCore.Mvc.Rendering;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
-using System.Linq;
-using System.Collections.Generic;
+using Microsoft.EntityFrameworkCore;
 
 namespace DeliveryWebApp.Pages.Orders
 {
     public class EditModel : PageModel
     {
-        private readonly DatabaseService _db;
-        public EditModel(DatabaseService db) => _db = db;
+        private readonly AppDbContext _context;
+
+        public EditModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
         [BindProperty]
-        public Order Order { get; set; }
+        public Order Order { get; set; } = null!;
 
-        public List<SelectListItem> CourierList { get; set; }
-        public List<SelectListItem> StatusList { get; set; }
+        public List<SelectListItem> CourierList { get; set; } = new();
+        public SelectList StatusList { get; set; } = null!;
+        public List<SelectListItem> ProductList { get; set; } = new();
 
-        public IActionResult OnGet(int id)
+        public bool ShowCancelWarning { get; set; }
+
+        public async Task<IActionResult> OnGetAsync(int id)
         {
-            Order = _db.GetOrderById(id);
+            Order = await _context.Orders
+                .Include(o => o.Customer)
+                .Include(o => o.OrderItems)
+                .ThenInclude(i => i.Product)
+                .FirstOrDefaultAsync(o => o.Id == id);
+
             if (Order == null) return NotFound();
 
-            CourierList = _db.GetAllCouriers()
-                .Select(c => new SelectListItem { Value = c.Id.ToString(), Text = c.Name })
-                .ToList();
-
-            StatusList = new List<SelectListItem>
-            {
-                new SelectListItem("Pending", "Pending"),
-                new SelectListItem("Cooking", "Cooking"),
-                new SelectListItem("Delivering", "Delivering"),
-                new SelectListItem("Completed", "Completed"),
-                new SelectListItem("Canceled", "Canceled")
-            };
-
+            await LoadDropdowns();
             return Page();
         }
 
-        public IActionResult OnPost()
+        public async Task<IActionResult> OnPostAsync()
         {
-            _db.UpdateOrder(Order);
-            return RedirectToPage("./Index");
+            var dbOrder = await _context.Orders.FindAsync(Order.Id);
+            if (dbOrder == null) return NotFound();
+
+            dbOrder.CourierId = Order.CourierId;
+            dbOrder.Status = Order.Status;
+
+            await _context.SaveChangesAsync();
+            return RedirectToPage("Index");
+        }
+
+        private async Task LoadDropdowns()
+        {
+            CourierList = await _context.Couriers
+                .Select(c => new SelectListItem { Value = c.Id.ToString(), Text = c.Name })
+                .ToListAsync();
+
+            ProductList = await _context.Products
+                .Select(p => new SelectListItem { Value = p.Id.ToString(), Text = p.Name })
+                .ToListAsync();
+
+            StatusList = new SelectList(Enum.GetValues(typeof(OrderStatus)));
         }
     }
 }

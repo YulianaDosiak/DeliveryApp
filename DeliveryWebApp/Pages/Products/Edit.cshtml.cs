@@ -1,41 +1,55 @@
 ﻿using DeliveryWebApp.Models;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
 using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
+using Microsoft.EntityFrameworkCore;
+using System.Linq;
+using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Products
 {
     public class EditModel : PageModel
     {
-        private readonly DatabaseService _db;
+        private readonly AppDbContext _context;
+
+        public EditModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
         [BindProperty]
         public Product Product { get; set; } = new();
 
-        public EditModel(DatabaseService db)
+        public async Task<IActionResult> OnGetAsync(int id)
         {
-            _db = db;
-        }
+            Product = await _context.Products.FindAsync(id);
 
-        public IActionResult OnGet(int id)
-        {
-            var product = _db.GetProductById(id);
-            if (product == null)
+            if (Product == null)
             {
                 return NotFound();
             }
-            Product = product;
             return Page();
         }
 
-        public IActionResult OnPost()
+        public async Task<IActionResult> OnPostAsync()
         {
             if (!ModelState.IsValid)
             {
                 return Page();
             }
 
-            _db.UpdateProduct(Product);
+            _context.Attach(Product).State = EntityState.Modified;
+
+            try
+            {
+                await _context.SaveChangesAsync();
+            }
+            catch (DbUpdateConcurrencyException)
+            {
+                if (!_context.Products.Any(p => p.Id == Product.Id)) return NotFound();
+                else throw;
+            }
+
             return RedirectToPage("./Index");
         }
     }

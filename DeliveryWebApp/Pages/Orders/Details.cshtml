@@ -7,73 +7,65 @@
 <div class="container">
     <h1 class="text-center mb-4" style="color: #ff1493;">Order Details</h1>
 
-    <div class="card mb-4 shadow-sm" style="border: 1px solid #ffc0cb; border-radius: 20px;">
-        <div class="card-header text-white fw-bold" style="background-color: #ff69b4; border-top-left-radius: 20px; border-top-right-radius: 20px;">
+    <div class="card mb-4 shadow-sm" style="border: 2px solid #ffc0cb; border-radius: 20px;">
+        <div class="card-header text-white fw-bold" style="background-color: #ff69b4; border-top-left-radius: 18px; border-top-right-radius: 18px;">
             Information
         </div>
         <div class="card-body">
             <dl class="row mb-0">
+                <dt class="col-sm-3 text-muted">Order ID</dt>
+                <dd class="col-sm-9 fw-bold" style="color: #d63384;">#@Model.OrderInfo.OrderId</dd>
+
                 <dt class="col-sm-3 text-muted">Customer</dt>
-                <dd class="col-sm-9 fw-bold" style="color: #d63384;">@Model.Order.CustomerName</dd>
+                <dd class="col-sm-9 fw-bold" style="color: #d63384;">@Model.OrderInfo.CustomerName</dd>
+
+                <dt class="col-sm-3 text-muted">Phone</dt>
+                <dd class="col-sm-9">@Model.OrderInfo.CustomerPhone</dd>
 
                 <dt class="col-sm-3 text-muted">Status</dt>
-                <dd class="col-sm-9"><span class="badge bg-secondary">@Model.Order.Status</span></dd>
+                <dd class="col-sm-9"><span class="badge shadow-sm" style="background-color: #ffb6c1; color: #8b0000;">@Model.OrderInfo.OrderStatus</span></dd>
 
                 <dt class="col-sm-3 text-muted">Total Amount</dt>
-                <dd class="col-sm-9 fw-bold text-success fs-5">@Model.Order.TotalAmount.ToString("C")</dd>
+                <dd class="col-sm-9 fw-bold text-success fs-5">@Model.OrderInfo.TotalAmount.ToString("N2") грн</dd>
             </dl>
         </div>
     </div>
 
-    <div class="row">
-        <div class="col-md-8">
-            <h4 style="color: #d63384;">Items in Order</h4>
-            <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
-                <table class="table table-hover mb-0">
-                    <thead style="background-color: #ffb6c1; color: #8b0000;">
-                        <tr>
-                            <th>Product</th>
-                            <th>Qty</th>
-                            <th>Price</th>
-                            <th>Total</th>
-                        </tr>
-                    </thead>
-                    <tbody>
-                        @foreach (var item in Model.OrderItems)
-                        {
-                            <tr>
-                                <td>@item.ProductName</td>
-                                <td>@item.Quantity</td>
-                                <td>@item.UnitPrice.ToString("C")</td>
-                                <td class="fw-bold">@item.TotalPrice.ToString("C")</td>
-                            </tr>
-                        }
-                    </tbody>
-                </table>
-            </div>
-        </div>
-
-        <div class="col-md-4">
-            <div class="card shadow-sm" style="border: 2px solid #ffc0cb; border-radius: 20px;">
-                <div class="card-body bg-light" style="border-radius: 20px;">
-                    <h5 style="color: #ff1493;">+ Add More Products</h5>
-                    <form method="post" asp-page-handler="AddProduct" asp-route-id="@Model.Order.Id">
-                        <div class="mb-2">
-                            <select asp-for="NewProductId" asp-items="Model.ProductList" class="form-select" style="border-radius: 10px;">
-                                <option value="">Select Product...</option>
-                            </select>
-                        </div>
-                        <div class="mb-3 d-flex gap-2">
-                            <input asp-for="NewQuantity" type="number" class="form-control" value="1" min="1" style="border-radius: 10px; width: 80px;" placeholder="Qty" />
-                            <button type="submit" class="btn w-100" style="background-color: #ff69b4; color: white; border-radius: 10px; font-weight: bold;">Add</button>
-                        </div>
-                    </form>
-                </div>
-            </div>
-        </div>
+    <h4 class="mb-3" style="color: #d63384;">Items in Order</h4>
+    <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
+        <table class="table table-hover mb-0" style="background-color: #fff0f5;">
+            <thead style="background-color: #ffb6c1; color: #8b0000;">
+                <tr>
+                    <th class="ps-4">Product</th>
+                    <th>Qty</th>
+                    <th>Price</th>
+                    <th>Total</th>
+                </tr>
+            </thead>
+            <tbody>
+                @foreach (var item in Model.OrderItems)
+                {
+                    <tr style="border-bottom: 1px solid #ffc0cb;">
+                        <td class="ps-4">@item.ProductName</td>
+                        <td>@item.Quantity</td>
+                        <td>@item.UnitPrice.ToString("N2") ₴ </td>
+                        <td class="fw-bold">@item.TotalPrice.ToString("N2") ₴</td>
+                    </tr>
+                }
+                @if (!Model.OrderItems.Any())
+                {
+                    <tr>
+                        <td colspan="4" class="text-center text-muted py-3">No items found.</td>
+                    </tr>
+                }
+            </tbody>
+        </table>
     </div>
 
-    <div class="mt-4">
-        <a asp-page="./Index" class="btn btn-secondary" style="border-radius: 20px;">Back to Orders</a>
+    <div class="mt-4 d-flex gap-2">
+        <a asp-page="./Edit" asp-route-id="@Model.OrderInfo.OrderId" class="btn text-white shadow-sm" style="background-color: #ff1493; border-radius: 20px; font-weight: bold; padding: 8px 25px;">
+            Edit Order / Items
+        </a>
+        <a asp-page="./Index" class="btn btn-secondary shadow-sm" style="border-radius: 20px; padding: 8px 25px;">Back to List</a>
     </div>
 </div>

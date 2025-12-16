@@ -1,29 +1,42 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
 using DeliveryWebApp.Models;
+using Microsoft.EntityFrameworkCore;
 
 namespace DeliveryWebApp.Pages.Orders
 {
     public class DeleteModel : PageModel
     {
-        private readonly DatabaseService _db;
-        public DeleteModel(DatabaseService db) => _db = db;
+        private readonly AppDbContext _context;
+
+        public DeleteModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
         [BindProperty]
-        public Order Order { get; set; }
+        public Order Order { get; set; } = null!;
 
-        public IActionResult OnGet(int id)
+        public async Task<IActionResult> OnGetAsync(int id)
         {
-            Order = _db.GetOrderById(id);
+            Order = await _context.Orders
+                .Include(o => o.Customer)
+                .FirstOrDefaultAsync(o => o.Id == id);
+
             if (Order == null) return NotFound();
             return Page();
         }
 
-        public IActionResult OnPost(int id)
+        public async Task<IActionResult> OnPostAsync()
         {
-            _db.DeleteOrder(id);
-            return RedirectToPage("./Index");
+            var order = await _context.Orders.FindAsync(Order.Id);
+            if (order != null)
+            {
+                _context.Orders.Remove(order);
+                await _context.SaveChangesAsync();
+            }
+            return RedirectToPage("Index");
         }
     }
 }

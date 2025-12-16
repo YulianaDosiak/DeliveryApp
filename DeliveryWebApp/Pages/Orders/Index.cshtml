@@ -6,58 +6,68 @@
 
 <div class="text-center mb-4">
     <h1>
-        <img src="~/images/kitty_float.gif" style="height: 60px; vertical-align: middle;" />
-        <span style="color:#ff1493; font-weight: bold; margin: 0 10px;">Orders List</span>
-        <img src="~/images/kitty_float.gif" style="height: 60px; vertical-align: middle; transform: scaleX(-1);" />
+        <span style="color:#ff1493; font-weight: bold;">Orders List</span>
     </h1>
 </div>
 
 <div class="container">
-    <div class="d-flex justify-content-end mb-3">
-        <a asp-page="Create" class="btn btn-lg shadow-sm"
-           style="background-color: #ff1493; color: white; border-radius: 25px; font-weight: bold; padding: 10px 25px;">
+    <div class="d-flex justify-content-between mb-3 align-items-center">
+        <a asp-page="Create" class="btn btn-lg text-white" style="background-color: #ff1493; border-radius: 20px;">
             + Create New Order
         </a>
+
+        <form method="get" class="d-flex align-items-center">
+            <input type="text" name="SearchString" value="@Model.SearchString" class="form-control me-2" placeholder="Search customer..." />
+            <button type="submit" class="btn btn-outline-secondary">Search</button>
+        </form>
     </div>
 
-    <div class="table-responsive shadow-sm" style="border-radius: 15px; overflow: hidden;">
-        <table class="table table-hover mb-0" style="background-color: #fff0f5;">
+    <div class="table-responsive">
+        <table class="table table-hover">
             <thead style="background-color: #ff69b4; color: white;">
                 <tr>
-                    <th style="padding: 15px;">Date</th>
-                    <th style="padding: 15px;">Customer</th>
-                    <th style="padding: 15px;">Courier</th>
-                    <th style="padding: 15px;">Total</th>
-                    <th style="padding: 15px; text-align: center;">Status</th>
-                    <th style="padding: 15px; text-align: center;">Actions</th>
+                    <th>ID</th>
+                    <th>Date</th>
+                    <th>Customer</th>
+                    <th>Total</th>
+                    <th>Status</th>
+                    <th>Actions</th>
                 </tr>
             </thead>
             <tbody>
                 @foreach (var item in Model.Orders)
                 {
-                    <tr style="border-bottom: 1px solid #ffc0cb;">
-                        <td style="vertical-align: middle; color: #4a4a4a;">@item.OrderDate.ToShortDateString() @item.OrderDate.ToShortTimeString()</td>
-                        <td style="vertical-align: middle; font-weight: 500; color: #d63384;">@item.CustomerName</td>
-                        <td style="vertical-align: middle; color: #4a4a4a;">@item.CourierName</td>
-                        <td style="vertical-align: middle; font-weight: bold;">@item.TotalAmount.ToString("C")</td>
-                        <td style="vertical-align: middle; text-align: center;">
-                            <span class="badge shadow-sm" style="background-color: #ffb6c1; color: #8b0000; border-radius: 10px; padding: 6px 12px;">@item.Status</span>
+                    <tr>
+                        <td>#@item.OrderId</td>
+
+                        <td>@item.OrderDate.ToString("g")</td>
+                        <td>@item.CustomerName</td>
+                        <td style="font-weight: bold;">@item.TotalAmount.ToString("N2") ₴ </td>
+
+                        <td>
+                            <span class="badge bg-secondary">@item.OrderStatus</span>
                         </td>
-                        <td style="vertical-align: middle; text-align: center;">
-                            <div class="d-flex gap-2 justify-content-center">
-                                <a asp-page="./Details" asp-route-id="@item.Id"
-                                   class="btn shadow-sm" style="background-color: #ffb6c1; color: #8b0000; border-radius: 20px; font-weight: bold;">Details</a>
 
-                                <a asp-page="./Edit" asp-route-id="@item.Id"
-                                   class="btn shadow-sm" style="background-color: white; color: #ff1493; border: 2px solid #ff1493; border-radius: 20px; font-weight: bold;">Edit</a>
-
-                                <a asp-page="./Delete" asp-route-id="@item.Id"
-                                   class="btn shadow-sm" style="background-color: #ff69b4; color: white; border-radius: 20px; font-weight: bold;">Delete</a>
-                            </div>
+                        <td>
+                            <a asp-page="./Details" asp-route-id="@item.OrderId" class="btn btn-sm btn-info">Details</a>
+                            <a asp-page="./Edit" asp-route-id="@item.OrderId" class="btn btn-sm btn-warning">Edit</a>
+                            <a asp-page="./Delete" asp-route-id="@item.OrderId" class="btn btn-sm btn-danger">Delete</a>
                         </td>
                     </tr>
                 }
             </tbody>
         </table>
     </div>
+
+    <nav class="mt-4">
+        <ul class="pagination justify-content-center">
+            <li class="page-item @(Model.PageIndex <= 1 ? "disabled" : "")">
+                <a class="page-link" asp-route-PageIndex="@(Model.PageIndex - 1)">Previous</a>
+            </li>
+            <li class="page-item disabled"><span class="page-link">Page @Model.PageIndex of @Model.TotalPages</span></li>
+            <li class="page-item @(Model.PageIndex >= Model.TotalPages ? "disabled" : "")">
+                <a class="page-link" asp-route-PageIndex="@(Model.PageIndex + 1)">Next</a>
+            </li>
+        </ul>
+    </nav>
 </div>

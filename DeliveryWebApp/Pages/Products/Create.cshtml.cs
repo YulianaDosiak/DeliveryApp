@@ -1,28 +1,38 @@
 ﻿using Microsoft.AspNetCore.Mvc;
 using Microsoft.AspNetCore.Mvc.RazorPages;
 using DeliveryWebApp.Models;
-using DeliveryWebApp.Services;
+using DeliveryWebApp.Data;
+using Microsoft.EntityFrameworkCore;
+using System.Threading.Tasks;
 
 namespace DeliveryWebApp.Pages.Products
 {
     public class CreateModel : PageModel
     {
-        private readonly DatabaseService _db;
-        [BindProperty] public Product Product { get; set; } = new();
+        private readonly AppDbContext _context;
 
-        public CreateModel(DatabaseService db) => _db = db;
+        public CreateModel(AppDbContext context)
+        {
+            _context = context;
+        }
 
-        public IActionResult OnPost()
+        [BindProperty]
+        public Product Product { get; set; } = new();
+
+        public async Task<IActionResult> OnPostAsync()
         {
             if (!ModelState.IsValid) return Page();
 
-            if (_db.ProductExists(Product.Name))
+            bool exists = await _context.Products.AnyAsync(p => p.Name == Product.Name);
+            if (exists)
             {
                 ModelState.AddModelError("Product.Name", "Product already exists!");
                 return Page();
             }
 
-            _db.CreateProduct(Product);
+            _context.Products.Add(Product);
+            await _context.SaveChangesAsync();
+
             return RedirectToPage("./Index");
         }
     }
