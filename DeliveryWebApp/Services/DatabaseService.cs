@@ -53,7 +53,7 @@ namespace DeliveryWebApp.Services
                     item.OrderId = order.Id;
 
                     if (item.Quantity < 0)
-                        throw new Exception("Негативна кількість товару! Транзакція скасовується.");
+                        throw new Exception("Negative quantity of product! Transaction is being canceled.");
 
                     _context.OrderItems.Add(item);
                 }
